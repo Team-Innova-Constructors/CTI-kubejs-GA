@@ -32,7 +32,9 @@
     "oxidizing_flame":"#FF6845",
     "melee_fiery_javelin":"#FF6C00",
     "phantom_forged":"#4BFFA3",
-    "birefringent":"#A5FFFD"
+    "birefringent":"#A5FFFD",
+    "elemental_release":"#006FE8",
+    "atomic_plasma_slash":"#8B45B5"
   },
   "material.cti": {
     "violium": "#A48DFF",
