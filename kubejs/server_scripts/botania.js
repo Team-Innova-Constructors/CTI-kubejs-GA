@@ -251,7 +251,7 @@ event.custom({
         "item": "minecraft:netherite_scrap"
       },
       {
-        "item": "minecraft:gold_ingot"
+        "item": "kubejs:compressed_hardlead"
       },
       {
         "item": "kubejs:tungsten_ingot"
@@ -259,7 +259,7 @@ event.custom({
     ],
     "mana": 125000,
     "output": {
-      "count": 1,
+      "count": 4,
       "item": "minecraft:netherite_ingot"
     },
     "toColor": 0x261B1B
@@ -281,7 +281,7 @@ event.custom({
     ],
     "mana": 750000,
     "output": {
-      "count": 3,
+      "count": 9,
       "item": "etshtinker:activated_chroma_plate"
     },
     "toColor": 0xFFFFFF

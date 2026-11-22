@@ -34,7 +34,16 @@
     "phantom_forged":"#4BFFA3",
     "birefringent":"#A5FFFD",
     "elemental_release":"#006FE8",
-    "atomic_plasma_slash":"#8B45B5"
+    "atomic_plasma_slash":"#8B45B5",
+    "plasma_activation":"#92A1E8",
+    "thermal_thrust":"#FFBD1F",
+    "unacceptable_weight":"#960069"
+    
+  },
+  "modifier.etshtinker": {
+    "swift_echo":"#68E9FF",
+    "wave_refraction":"#869BFF",
+    "ion_focusing":"#454BB0"
   },
   "material.cti": {
     "violium": "#A48DFF",
@@ -62,6 +71,7 @@
     "source_gem": "#F18CFF",
     "terrasteel": "#4BFF4E",
     "sturdy_sheet": "#3B2754",
+    "hydra_scale_beta": "#2E2C4D",
     "swet_bronze": "#ffe978"
   }
 }

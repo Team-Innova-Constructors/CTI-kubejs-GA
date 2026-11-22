@@ -255,4 +255,5 @@ ServerEvents.recipes(event => {
     craftableMaterial("kubejs:source_gem", 'ars_nouveau:source_gem')
     craftableMaterial("kubejs:terrasteel", 'botania:terrasteel_ingot')
     craftableMaterial("kubejs:fortunes_favor", 'meetyourfight:fortunes_favor')
+    craftableMaterial("kubejs:hydra_scale_beta", 'kubejs:hydra_scale_beta')
 })

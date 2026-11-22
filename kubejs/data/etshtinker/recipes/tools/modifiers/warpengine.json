@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:modifier",
+  "inputs": [
+    {
+      "item": "etshtinker:exotic_matter"
+    },
+    {
+      "item": "mekanism:teleportation_core"
+    }
+  ],
+  "tools": {
+    "item": "etshtinker:constrained_plasma_saber"
+  },
+  "slots": {
+    "abilities": 1
+  },
+  "allow_crystal": true,
+  "result": "cti:warp_engine",
+  "level": {
+    "max": 3
+  }
+}

@@ -986,4 +986,13 @@ ServerEvents.recipes(event => {
     event.shapeless('kubejs:silicon_block', '9x ae2:silicon')
     event.shapeless('9x ae2:certus_quartz_crystal', 'kubejs:dense_certus_block')
     event.shapeless('kubejs:dense_certus_block', '9x ae2:certus_quartz_crystal')
+    event.shaped(Item.of('kubejs:hydra_scale_beta', 1), [
+        ' A ',
+        'BCB',
+        ' A '
+    ], {
+        A: "thermal:steel_dust",
+        B: "etshtinker:hardlead_plate",
+        C: 'cloudertinker:hydra_scale'
+    })
 })

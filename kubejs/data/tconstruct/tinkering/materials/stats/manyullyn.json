@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "etshtinker:plasma_generator": {
+      "damagemultiplier": 1,
+      "criticalrate": 0.44,
+      "fluidefficiency": 0.9,
+      "slash_color": 7
+    }
+  }
+}

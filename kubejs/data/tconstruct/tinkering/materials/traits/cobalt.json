@@ -31,6 +31,16 @@
         "level": 1,
         "name": "cti:light_step"
       }
+    ],
+    "etshtinker:plasma_generator": [
+      {
+        "name": "tconstruct:lightweight",
+        "level": 5
+      },
+      {
+        "name": "etshtinker:swift_echo",
+        "level": 1
+      }
     ]
   }
 }

@@ -54,6 +54,12 @@
       "durability": 540,
       "knockback_resistance": 0.05,
       "toughness": 1.0
+    },
+    "etshtinker:plasma_generator": {
+      "damagemultiplier": 0.75,
+      "criticalrate": 0.154,
+      "fluidefficiency": 1.15,
+      "slash_color": 6
     }
   }
 }
