@@ -1792,4 +1792,225 @@ ServerEvents.recipes(event => {
         }
     })
 
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": true,
+        "inputs": [
+            {
+                "item": "mekanism:alloy_atomic"
+            },
+            {
+                "item": "mekanism:alloy_atomic"
+            },
+            {
+                "item": "mekanism:alloy_atomic"
+            },
+            {
+                "item": "mekanism:ultimate_control_circuit"
+            },
+            {
+                "item": "mekanism:ultimate_control_circuit"
+            }
+        ],
+        "level": 1,
+        "result": "cti:atomic_plasma_slash",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "cti:atomic_plasma_slash",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "cti:warp_engine_turnback",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "cti:warp_engine",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": true,
+        "inputs": [
+            {
+                "item": "etshtinker:exotic_matter"
+            },
+            {
+                "item": "mekanism:laser_amplifier"
+            }
+        ],
+        "level": 1,
+        "result": "cti:warp_engine_turnback",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "cti:warp_engine_strike",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": true,
+        "inputs": [
+            {
+                "item": "mekanism:laser"
+            },
+            {
+                "item": "tinkerscalibration:iceland_spar_crystal",
+                "amount_needed": 4
+            },
+            {
+                "item": "mekanism:laser_amplifier"
+            }
+        ],
+        "level": 1,
+        "result": "etshtinker:wave_refraction",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "etshtinker:wave_refraction",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": true,
+        "inputs": [
+            {
+                "item": "mekanism:laser_amplifier"
+            },
+            {
+                "item": "industrialforegoing:laser_lens14",
+            },
+            {
+                "item": "mekanism:laser_tractor_beam"
+            }
+        ],
+        "level": 1,
+        "result": "etshtinker:ion_focusing",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "etshtinker:ion_focusing",
+        "slots": {
+            "upgrades": 1
+        },
+        "tools": {
+            "item": "etshtinker:constrained_plasma_saber"
+        }
+    })
+
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": true,
+        "inputs": [
+            {
+                "item": "twilightforest:fiery_ingot",
+            },
+            {
+                "item":"create:blaze_cake",
+                "amount_needed": 4
+            },
+            {
+                "item":"thermal:fluid_duct_windowed",
+                "amount_needed": 16
+            },
+        ],
+        "level": 1,
+        "result": "cti:thermal_thrust",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/melee"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": false,
+        "inputs": [
+            {
+                "item": "etshtinker:coronation_alloy",
+            },
+            {
+                "item":"immersiveengineering:dust_hop_graphite",
+                "amount_needed": 8
+            },
+            {
+                "item":"kubejs:dust_pyrotheum",
+                "amount_needed": 16
+            },
+        ],
+        "level": 2,
+        "result": "cti:thermal_thrust",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/melee"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "cti:thermal_thrust",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/melee"
+        }
+    })
+
 })

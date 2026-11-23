@@ -199,6 +199,7 @@
     "item.kubejs.silicon_carbide":"碳化硅",
     "item.kubejs.life_crystal":"生命水晶碎块",
     "item.kubejs.dust_aerotheum":"清风粉",
+    "item.kubejs.hydra_scale_beta":"凶兽鳞片贝塔",
 
     "item.kubejs.cosmic_mechanism":"宇宙构象",
     "item.kubejs.electro_magnetic_mechanism":"电磁构象",
@@ -441,6 +442,9 @@
 
     "material.kubejs.fortunes_favor": "命运之眷",
     "material.kubejs.fortunes_favor.flavor": "命运之眷",
+
+    "material.kubejs.hydra_scale_beta": "凶兽鳞片贝塔",
+    "material.kubejs.hydra_scale_beta.flavor": "加工改造过后的凶兽鳞片",
 
 
 

@@ -1,0 +1,65 @@
+{
+  "condition": {
+    "modid": "mekanism",
+    "type": "forge:mod_loaded"
+  },
+  "stats": {
+    "etshtinker:plasma_generator": {
+      "damagemultiplier": 3.5,
+      "criticalrate": 1,
+      "fluidefficiency": 0.875,
+      "slash_color": 7
+    },
+    "etshtinker:fluid_chamber": {
+      "fluid_capacity": 160000
+    },
+    "etshtinker:ionizer": {
+      "cooldown": 180,
+      "plasmarange": 100,
+      "damagemultiplier": 24
+    },
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": 9.50,
+      "mining_speed": -0.11,
+      "melee_speed": -0.5,
+      "melee_damage": 2
+    },
+    "tconstruct:head": {
+      "durability": 12598,
+      "mining_speed": 5,
+      "mining_tier": "minecraft:netherite",
+      "melee_attack": 12.5
+    },
+    "tconstruct:maille": {},
+    "tconstruct:plating_helmet": {
+      "armor": 8.0,
+      "durability": 19200,
+      "knockback_resistance": 1,
+      "toughness": 8
+    },
+    "tconstruct:plating_chestplate": {
+      "armor": 10.0,
+      "durability": 20480,
+      "knockback_resistance": 1,
+      "toughness": 8
+    },
+    "tconstruct:plating_leggings": {
+      "armor": 9.0,
+      "durability": 17500,
+      "knockback_resistance": 1,
+      "toughness": 8
+    },
+    "tconstruct:plating_boots": {
+      "armor": 7.0,
+      "durability": 15000,
+      "knockback_resistance": 1,
+      "toughness": 8
+    },
+    "tconstruct:plating_shield": {
+      "durability": 16384,
+      "knockback_resistance": 1,
+      "toughness": 8
+    }
+  }
+}

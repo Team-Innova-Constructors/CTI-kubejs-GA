@@ -1,0 +1,29 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "item": "twilightforest:triple_bow"
+    },
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    }
+  ],
+  "result": "tconstruct:multishot",
+  "slots": {
+    "abilities": 1
+  },
+  "level": 2,
+  "tools": {
+    "tag": "tconstruct:modifiable/ranged/bows"
+  }
+}
