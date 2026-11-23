@@ -1,0 +1,47 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "ABACABA",
+    "BDEFEDB",
+    "AEGGGEA",
+    "CEHIHEC",
+    "AEGGGEA",
+    "BDEJEDB",
+    "ABACABA"
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:storage_steel"
+    },
+    "B": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "C": {
+      "item": "powah:energy_cable_niotic"
+    },
+    "D": {
+      "item": "immersiveengineering:concrete"
+    },
+    "E": {
+      "item": "mekanism:superheating_element"
+    },
+    "F": {
+      "item": "cookingforblockheads:sink"
+    },
+    "G": {
+      "item": "immersivepetroleum:paraffin_wax"
+    },
+    "H": {
+      "item": "create:propeller"
+    },
+    "I": {
+      "item": "powah:battery_niotic"
+    },
+    "J": {
+      "item": "immersiveengineering:rs_engineering"
+    }
+  },
+  "result": {
+    "item": "cti_integration:combustion_generator"
+  }
+}

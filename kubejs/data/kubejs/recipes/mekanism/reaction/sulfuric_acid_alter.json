@@ -1,6 +1,6 @@
 {
   "type": "mekanism:reaction",
-  "duration": 10,
+  "duration": 180,
   "fluidInput": {
     "amount": 250,
     "fluid": "kubejs:fuming_sulfuric_acid"
@@ -10,7 +10,7 @@
     "gas": "mekanism:sulfuric_acid"
   },
   "gasOutput": {
-    "amount": 750,
+    "amount": 500,
     "gas": "mekanism:sulfuric_acid"
   },
   "itemInput": {

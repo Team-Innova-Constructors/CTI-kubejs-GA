@@ -19,6 +19,7 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.press('8x ae2:printed_calculation_processor', ['8x ae2:certus_quartz_crystal', 'kubejs:universal_press']).energy(2000)
   event.recipes.thermal.press('8x ae2:printed_engineering_processor', ['8x #forge:gems/diamond', 'kubejs:universal_press']).energy(2000)
   event.recipes.thermal.press('8x ae2:printed_logic_processor', ['8x #forge:ingots/gold', 'kubejs:universal_press']).energy(2000)
+  event.recipes.thermal.press('immersiveengineering:graphite_electrode', ['4x cti_integration:refined_graphite', 'tconstruct:rod_cast']).energy(2000)
   //感应炉
   event.recipes.thermal.smelter('4x etshtinker:hardlead_plate', ['3x #forge:ingots/lead', 'etshtinker:bismuth_ingot']).energy(10000)
   event.recipes.thermal.smelter('2x tinkers_thinking:tinkers_bronze_ingot', ['2x #forge:ingots/copper', 'minecraft:sand']).energy(4000)
@@ -50,6 +51,7 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.refinery([Item.of('thermal:tar').withChance(1.25), Fluid.of('thermal:refined_fuel', 200)], Fluid.of('thermal:heavy_oil', 200))
   event.recipes.thermal.refinery([Item.of('minecraft:honeycomb').withChance(0.75), Fluid.of('cofh_core:honey', 500)], Fluid.of('kubejs:royal_jelly', 250))
   event.recipes.thermal.refinery([Item.of('kubejs:stable_slag').withChance(1.15), Fluid.of('tinkerscalibration:moltentitanium', 180)], Fluid.of('kubejs:used_lava', 200)).energy(25000)
+  event.recipes.thermal.refinery([Fluid.of('kubejs:co2',1000), Fluid.of("mekanism:hydrogen", 1000)], Fluid.of('kubejs:water_gas', 1000)).energy(15000)
   //结晶器
   event.recipes.thermal.crystallizer('2x obscure_api:astral_dust', ['obscure_api:astral_dust', Fluid.of('manaliquidizer:mana_fluid', 16000)]).energy(10000)
   event.recipes.thermal.crystallizer('6x mekanism:fluorite_gem', ['mekanism:fluorite_gem', Fluid.of('kubejs:crystal_growth', 100)]).energy(2000)
@@ -87,14 +89,14 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.pyrolyzer([Item.of('immersivepetroleum:bitumen').withChance(1.45),'minecraft:sand',Item.of('thermal:tar').withChance(2.25), Fluid.of('thermal:heavy_oil', 4000)], '#forge:oil_sand').energy(8000)
   event.recipes.thermal.pyrolyzer([Item.of('thermal:coal_coke').withChance(1.25),Item.of('thermal:tar').withChance(2.25), Fluid.of("thermal:heavy_oil", 200)], 'immersivepetroleum:bitumen').energy(10000)
   //压缩能源炉
-  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:diesel', 1000)).energy(5000000)
-  event.recipes.thermal.compression_fuel(Fluid.of('industrialforegoing:biofuel', 1000)).energy(5000000)
-  event.recipes.thermal.compression_fuel(Fluid.of('thermal:refined_fuel', 1000)).energy(6000000)
-  event.recipes.thermal.compression_fuel(Fluid.of('immersiveengineering:ethanol', 1000)).energy(7000000)
-  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:gasoline', 1000)).energy(8000000)
-  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:ethylene', 1000)).energy(9500000)
-  event.recipes.thermal.compression_fuel(Fluid.of('kubejs:methane', 1000)).energy(10500000)
-  event.recipes.thermal.compression_fuel(Fluid.of('kubejs:ethyne', 200)).energy(12000000)
+  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:diesel', 1000)).energy(400000)
+  event.recipes.thermal.compression_fuel(Fluid.of('industrialforegoing:biofuel', 1000)).energy(200000)
+  event.recipes.thermal.compression_fuel(Fluid.of('thermal:refined_fuel', 1000)).energy(600000)
+  event.recipes.thermal.compression_fuel(Fluid.of('immersiveengineering:ethanol', 1000)).energy(250000)
+  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:gasoline', 1000)).energy(800000)
+  event.recipes.thermal.compression_fuel(Fluid.of('immersivepetroleum:ethylene', 1000)).energy(125000)
+  event.recipes.thermal.compression_fuel(Fluid.of('kubejs:methane', 1000)).energy(750000)
+  event.recipes.thermal.compression_fuel(Fluid.of('kubejs:ethyne', 200)).energy(935000)
 
 //有机灌注器
   event.recipes.thermal.insolator(['4x thermal:rubberwood_log',Item.of('thermal:rubberwood_sapling').withChance(1.1)],'thermal:rubberwood_sapling').water(1000).energy(60000)
@@ -144,6 +146,9 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.smelter_catalyst("undergarden:catalyst").primaryMod(2.375).secondaryMod(2.4).energyMod(0.5).minChance(0.05).useChance(0)
   event.recipes.thermal.pulverizer_catalyst("cti:orb_of_curse").primaryMod(3.125).secondaryMod(3.2).energyMod(0.35).minChance(0.05).useChance(0)
   event.recipes.thermal.smelter_catalyst("cti:orb_of_curse").primaryMod(3.125).secondaryMod(3.2).energyMod(0.35).minChance(0.05).useChance(0)
+
+  event.recipes.thermal.pulverizer_catalyst('cti_integration:refined_graphite').primaryMod(4.6).secondaryMod(4.6).energyMod(0.8).minChance(0.05).useChance(0.55)
+  event.recipes.thermal.smelter_catalyst("cti_integration:refined_graphite").primaryMod(4.6).secondaryMod(4.6).energyMod(0.8).minChance(0.05).useChance(0.55)
   //锯木机
   event.recipes.thermal.sawmill('6x create:shaft','create:andesite_alloy')
   //次级能源炉燃烧组件

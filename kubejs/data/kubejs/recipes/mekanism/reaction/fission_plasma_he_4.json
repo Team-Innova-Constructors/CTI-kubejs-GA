@@ -1,0 +1,21 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 10,
+  "fluidInput": {
+    "amount": 4000,
+    "fluid": "kubejs:helium_4"
+  },
+  "gasInput": {
+    "amount": 5000,
+    "gas": "mekanism:nuclear_waste"
+  },
+  "gasOutput": {
+    "amount": 100,
+    "gas": "cti:fission_plasma"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "avaritia:neutron_ingot"
+    }
+  }
+}

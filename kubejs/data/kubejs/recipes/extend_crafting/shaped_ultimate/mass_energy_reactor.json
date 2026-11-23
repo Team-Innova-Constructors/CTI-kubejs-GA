@@ -1,0 +1,52 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AAABCBAAA",
+    "ADABEBADA",
+    "AABAFABAA",
+    "BBAGHGABB",
+    "CEIJKJIEC",
+    "BBAGHGABB",
+    "AABAFABAA",
+    "ADABEBADA",
+    "AAABCBAAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:protonium_block"
+    },
+    "B": {
+      "item": "mekanism:sps_casing"
+    },
+    "C": {
+      "item": "mekanism:sps_port"
+    },
+    "D": {
+      "item": "kubejs:violium_core"
+    },
+    "E": {
+      "item": "cti_integration:annihilation_constraint_sphere"
+    },
+    "F": {
+      "item": "kubejs:electronium_block"
+    },
+    "G": {
+      "item": "kubejs:atherium_alloy"
+    },
+    "H": {
+      "item": "etshtinker:anti_neutronium"
+    },
+    "I": {
+      "item": "mekaevolution:infinite_control_circuit"
+    },
+    "J": {
+      "item": "kubejs:atherium_casing"
+    },
+    "K": {
+      "item": "kubejs:aetherium_core"
+    }
+  },
+  "result": {
+    "item": "cti_integration:mass_energy_reactor"
+  }
+}

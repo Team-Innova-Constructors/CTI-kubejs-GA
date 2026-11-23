@@ -110,12 +110,11 @@ LootJS.modifiers(event => {
         ],
         //亡灵海盗船普通宝藏
         seas_dungeon_ship_cheap: [
-            { item: 'cyclic:gem_amber', count: 2, chance: 0.6 },//琥珀结晶
-            { item: 'tconstruct:hepatizon_ingot', count: 2, chance: 0.6 },//黑色科林斯青铜
+            { item: 'tconstruct:hepatizon_ingot', count: 2, chance: 0.9 },//黑色科林斯青铜
+            { item: 'tconstruct:hepatizon_ingot', count: 4, chance: 0.6 },//黑色科林斯青铜
         ],
         //亡灵海盗船高级宝藏
         seas_dungeon_ship_treasure: [
-            { item: 'cyclic:gem_obsidian', count: 2, chance: 0.6 },//黑耀石结晶
             { item: 'industrialforegoing:advanced_black_hole_tank', count: 1, chance: 0.4 },//黑洞流体储罐T3
             { item: 'l2complements:explosion_shard', count: 2, chance: 0.4 },//破灭残片
             { item: Item.of('sophisticatedstorage:netherite_barrel', '{woodType:"oak"}'), count: 1, chance: 0.4 },//下界合金木桶

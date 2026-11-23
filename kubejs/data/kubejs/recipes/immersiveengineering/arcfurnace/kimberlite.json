@@ -1,0 +1,21 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+  ],
+  "energy": 512000,
+  "input": {
+    "base_ingredient": {
+      "item": "cti_integration:kimberlite"
+    },
+    "count": 1
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "cti_integration:refined_graphite"
+      },
+      "count": 8
+    }
+  ],
+  "time": 128
+}

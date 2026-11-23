@@ -447,6 +447,11 @@ ServerEvents.tags('fluid', event => {
         'kubejs:hot_heavymetal_lava',
         'kubejs:hot_heavycrystal_lava',
         'kubejs:tar_mix',
+        'kubejs:co2',
+        'kubejs:ch3oh',
+        'kubejs:dme',
+        'kubejs:hcho',
+        'kubejs:phenol',
     ]
     for (let i of needTags) {
         event.add(`${i}`, `${i}`)

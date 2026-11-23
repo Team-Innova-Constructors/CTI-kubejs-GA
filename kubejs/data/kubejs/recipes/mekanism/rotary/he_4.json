@@ -1,0 +1,19 @@
+{
+  "type": "mekanism:rotary",
+  "fluidInput": {
+    "amount": 1,
+    "gas": "kubejs:helium_4"
+  },
+  "fluidOutput": {
+    "amount": 1,
+    "fluid": "kubejs:helium_4"
+  },
+  "gasInput": {
+    "amount": 1,
+    "gas": "cti_integration:helium_4"
+  },
+  "gasOutput": {
+    "amount": 1,
+    "gas": "cti_integration:helium_4"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "ABCBA",
+    "BABAB",
+    "DBEBD",
+    "BABAB",
+    "ABCBA"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:smooth_sky_stone_block"
+    },
+    "B": {
+      "item": "etshtinker:hardlead_plate"
+    },
+    "C": {
+      "item": "ae2:wireless_receiver"
+    },
+    "D": {
+      "item": "ae2:fluix_smart_cable"
+    },
+    "E": {
+      "item": "ae2:singularity"
+    }
+  },
+  "result": {
+    "item": "expatternprovider:wireless_connect",
+    "count": 2
+  }
+}

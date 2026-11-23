@@ -29,6 +29,7 @@ ServerEvents.recipes(event => {
     event.recipes.powah.energizing(['minecraft:bone_meal','thermal:phytogro','biomancy:nutrient_paste'], 'kubejs:phytogro_zero',80000)
     event.recipes.powah.energizing(['tinkers_reforged:red_beryl_gem',"tinkers_reforged:hureaulite_gem","tinkerscalibration:vibrating_crystal","tinkers_reforged:epidote_gem","minecraft:diamond","ae2:fluix_crystal"], Item.of("etshtinker:earth_crystal",1),2500000)
     event.recipes.powah.energizing(["ae2:quartz_block","ae2:quartz_block","ae2:quartz_block","ae2:quartz_block","ae2:quartz_block","ae2:quartz_block"], Item.of("ae2:charged_certus_quartz_crystal",24),1024000)
+    event.recipes.powah.energizing(['kubejs:violium_alloy','kubejs:violium_alloy','kubejs:violium_alloy','kubejs:particle_container','ae2:calculation_processor'], Item.of('cti_integration:annihilation_constraint_sphere',3),7000000)
     let level=[
       "nitro",
       "spirited",

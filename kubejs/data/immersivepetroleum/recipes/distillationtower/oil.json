@@ -13,6 +13,10 @@
   },
   "results": [
     {
+      "amount": 500,
+      "fluid": "pneumaticcraft:lpg"
+    },
+    {
       "amount": 400,
       "fluid": "immersivepetroleum:naphtha"
     },

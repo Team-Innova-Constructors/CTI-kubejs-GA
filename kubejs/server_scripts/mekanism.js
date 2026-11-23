@@ -672,7 +672,7 @@ event.custom({
   },
   "itemInput": {
     "ingredient": {
-      "item": "immersiveengineering:ingot_hop_graphite"
+      "item": "cti_integration:refined_graphite"
     }
   },
   "itemOutput": {

@@ -89,6 +89,8 @@ ServerEvents.recipes(event => {
 		'pneumaticcraft:thermo_plant/gasoline',
 		'pneumaticcraft:thermo_plant/lpg',
 		'pneumaticcraft:thermo_plant/plastic_from_lpg',
+		'pneumaticcraft:thermo_plant/plastic_from_naphtha',
+		'pneumaticcraft:thermo_plant/plastic_from_biodiesel',
 
 		'pneumaticcraft:thermo_plant/lubricant_from_biodiesel',
 		'pneumaticcraft:thermo_plant/lubricant_from_diesel',

@@ -1,0 +1,52 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "ABBAAABBA",
+    "BCCCDCCCB",
+    "BEFFEFFEB",
+    "BGHGHGHGB",
+    "IGJGJGJGI",
+    "BGHGHGHGB",
+    "BEFFEFFEB",
+    "BKKKDKKKB",
+    "ABBAAABBA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:induction_casing"
+    },
+    "B": {
+      "item": "mekanismgenerators:fusion_reactor_frame"
+    },
+    "C": {
+      "item": "mekanismgenerators:turbine_blade"
+    },
+    "D": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "E": {
+      "item": "kubejs:reactor_casing"
+    },
+    "F": {
+      "item": "kubejs:protonium_block"
+    },
+    "G": {
+      "item": "mekanism:dynamic_tank"
+    },
+    "H": {
+      "item": "cataclysm:lava_power_cell"
+    },
+    "I": {
+      "item": "mekaevolution:cosmic_control_circuit"
+    },
+    "J": {
+      "item": "kubejs:aetherium_core"
+    },
+    "K": {
+      "item": "cataclysm:witherite_ingot"
+    }
+  },
+  "result": {
+    "item": "cti_integration:fusion_reactor"
+  }
+}

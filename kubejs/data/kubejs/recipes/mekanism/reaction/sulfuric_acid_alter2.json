@@ -1,0 +1,21 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 80,
+  "fluidInput": {
+    "amount": 1000,
+    "fluid": "kubejs:fuming_sulfuric_acid"
+  },
+  "gasInput": {
+    "amount": 1000,
+    "tag": "mekanism:water_vapor"
+  },
+  "gasOutput": {
+    "amount": 4000,
+    "gas": "mekanism:sulfuric_acid"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:dusts/sulfur"
+    }
+  }
+}

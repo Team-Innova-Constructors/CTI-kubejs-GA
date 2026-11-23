@@ -1,6 +1,6 @@
 PlayerEvents.loggedIn(event => {
     var player = event.player;
-    var text = Text.green("工匠：技艺革新[版本:0.46]").hover("材料大重做与数值平衡");
+    var text = Text.green("工匠：技艺革新[版本:0.46a]").hover("材料大重做与数值平衡");
     player.tell(text);
 });
 PlayerEvents.loggedIn(event => {
