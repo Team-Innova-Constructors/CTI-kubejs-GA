@@ -37,7 +37,8 @@
     "atomic_plasma_slash":"#8B45B5",
     "plasma_activation":"#92A1E8",
     "thermal_thrust":"#FFBD1F",
-    "unacceptable_weight":"#960069"
+    "unacceptable_weight":"#960069",
+    "stellar_fiery":"#FFC5DA"
     
   },
   "modifier.etshtinker": {

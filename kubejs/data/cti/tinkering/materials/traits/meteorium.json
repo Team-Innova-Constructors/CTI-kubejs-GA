@@ -1,4 +1,18 @@
 {
+  "default": [
+    {
+      "name": "cti:stellar_blessing",
+      "level": 1
+    },
+    {
+      "name": "cti:stellar_fiery",
+      "level": 1
+    },
+    {
+      "name": "cti:thermal_thrust",
+      "level": 1
+    }
+  ],
   "perStat" : {
     "tconstruct:armor": [
       {
@@ -10,8 +24,8 @@
         "level": 1
       },
       {
-        "name": "cti:outer_space",
-        "level": 1
+        "level": 2,
+        "name": "cti:fiery_capable"
       }
     ]
   }

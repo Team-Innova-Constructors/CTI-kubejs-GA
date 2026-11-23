@@ -1978,6 +1978,31 @@ ServerEvents.recipes(event => {
         }
     })
     event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": false,
+        "inputs": [
+            {
+                "item": "etshtinker:coronation_alloy",
+            },
+            {
+                "item":"immersiveengineering:dust_hop_graphite",
+                "amount_needed": 8
+            },
+            {
+                "item":"kubejs:dust_pyrotheum",
+                "amount_needed": 16
+            },
+        ],
+        "level": 2,
+        "result": "cti:thermal_thrust",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/melee"
+        }
+    })
+    event.custom({
         "type": "tconstruct:modifier_salvage",
         "modifier": "cti:thermal_thrust",
         "slots": {
