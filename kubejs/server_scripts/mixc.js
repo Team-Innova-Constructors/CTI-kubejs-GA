@@ -513,7 +513,7 @@ ServerEvents.recipes(event => {
         {
             A: 'ae2:fluix_smart_cable',
             B: 'ae2:smooth_sky_stone_block',
-            C: 'kubejs:tungsten_steel_ingot',
+            C: "kubejs:graphene",
             D: 'ae2:wireless_receiver',
         }
     )

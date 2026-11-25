@@ -97,7 +97,7 @@ event.shaped(Item.of('ae2additions:super_cell_component_4096k',2), [
 ],
 {
   A:'ae2:engineering_processor',
-  B: 'kubejs:tungsten_steel_ingot',
+  B: "kubejs:graphene",
   C: 'ae2additions:super_cell_component_1024k',
   D:'cti:rasterite'
 }

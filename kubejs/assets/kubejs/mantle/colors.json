@@ -38,7 +38,9 @@
     "plasma_activation":"#92A1E8",
     "thermal_thrust":"#FFBD1F",
     "unacceptable_weight":"#960069",
-    "stellar_fiery":"#FFC5DA"
+    "stellar_fiery":"#FFC5DA",
+    "narrow_escape":"#42E2ED",
+    "turn_bad_to_blessing":"#D576DE"
     
   },
   "modifier.etshtinker": {

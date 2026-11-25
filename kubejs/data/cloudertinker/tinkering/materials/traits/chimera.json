@@ -6,7 +6,7 @@
         "level": 1
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:turn_bad_to_blessing",
         "level": 1
       }
     ],
@@ -16,7 +16,7 @@
         "level": 1
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:turn_bad_to_blessing",
         "level": 1
       }
     ],
@@ -26,7 +26,7 @@
         "level": 1
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:turn_bad_to_blessing",
         "level": 1
       }
     ],
@@ -36,7 +36,7 @@
         "level": 1
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:turn_bad_to_blessing",
         "level": 1
       }
     ],
@@ -46,17 +46,17 @@
         "level": 1
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:turn_bad_to_blessing",
         "level": 1
       }
     ],
     "tconstruct:maille": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 2
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -71,10 +71,10 @@
     "tconstruct:shield_core": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 2
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -89,10 +89,10 @@
     "tconstruct:plating_helmet": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 5
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -103,10 +103,10 @@
     "tconstruct:plating_chestplate": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 5
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -117,10 +117,10 @@
     "tconstruct:plating_leggings": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 5
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -131,10 +131,10 @@
     "tconstruct:plating_boots": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 5
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {
@@ -145,10 +145,10 @@
     "tconstruct:plating_shield": [
       {
         "name": "cloudertinker:variabloodarmor",
-        "level": 1
+        "level": 5
       },
       {
-        "name": "cloudertinker:unrestrainedsystem",
+        "name": "cti:narrow_escape",
         "level": 1
       },
       {

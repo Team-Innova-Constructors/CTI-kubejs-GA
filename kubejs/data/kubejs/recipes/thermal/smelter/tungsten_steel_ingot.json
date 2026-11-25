@@ -3,16 +3,16 @@
     "ingredient": [
       {
         "item": "kubejs:tungsten_ingot",
-        "count":4
+        "count":6
       },
       {
         "item": "kubejs:graphene",
-        "count":2
+        "count":4
       }
     ],
     "result": [
       {
-        "item": "kubejs:tungsten_steel_ingot",
+        "item": "kubejs:tungsten_carbide_powder",
         "chance": 1.25
       },
       {

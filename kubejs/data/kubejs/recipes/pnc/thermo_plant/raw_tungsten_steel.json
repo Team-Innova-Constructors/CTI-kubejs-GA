@@ -1,0 +1,20 @@
+{
+  "type": "pneumaticcraft:thermo_plant",
+  "exothermic": false,
+  "fluid_input": {
+    "type": "pneumaticcraft:fluid",
+    "amount": 10,
+    "fluid": "tconstruct:molten_cobalt"
+  },
+  "item_input": {
+    "item": "kubejs:tungsten_carbide_powder"
+  },
+  "item_output": {
+    "item": "kubejs:raw_tungsten_steel"
+  },
+  "pressure": 9.0,
+  "speed": 20,
+  "temperature": {
+    "min_temp": 1973
+  }
+}

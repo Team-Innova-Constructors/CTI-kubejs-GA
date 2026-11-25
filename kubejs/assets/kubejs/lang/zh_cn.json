@@ -480,6 +480,9 @@
     "item.kubejs.carbon_plate": "碳复合板",
     "item.kubejs.pneumatic_shield": "压强抵抗装置",
 
+    "item.kubejs.tungsten_carbide_powder": "碳化钨",
+    "item.kubejs.raw_tungsten_steel": "粗制钨钢",
+
     "material.cti.violium": "维奥合金",
     "material.cti.violium.flavor": "紫紫的",
     "material.cti.violium.encyclopedia": "由致密材料融合而成的致密金属，坚固且耐用。",

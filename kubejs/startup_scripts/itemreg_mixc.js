@@ -100,4 +100,6 @@ StartupEvents.registry("item",event=>{
     event.create("industrial_gel","basic")
     event.create("quantum_alloy_ingot","basic")
     event.create("hydra_scale_beta","basic")
+    event.create("tungsten_carbide_powder","basic")
+    event.create("raw_tungsten_steel","basic")
 })
