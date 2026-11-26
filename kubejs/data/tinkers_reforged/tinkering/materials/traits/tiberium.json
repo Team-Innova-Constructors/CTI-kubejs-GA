@@ -2,38 +2,62 @@
   "default": [
     {
       "level": 1,
-      "name": "cti:nerf_colossal"
+      "name": "cti:thermal_unstable"
+    },
+    {
+      "level": 2,
+      "name": "cti:high_heat"
     }
   ],
   "perStat": {
     "tconstruct:maille": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:weapon_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:reactiveexplosivearmor",
+        "level": 1
       }
     ],
     "tconstruct:plating_boots": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:weapon_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:reactiveexplosivearmor",
+        "level": 1
       }
     ],
     "tconstruct:plating_chestplate": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:weapon_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:reactiveexplosivearmor",
+        "level": 1
       }
     ],
     "tconstruct:plating_helmet": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:weapon_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:reactiveexplosivearmor",
+        "level": 1
       }
     ],
     "tconstruct:plating_leggings": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:weapon_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:reactiveexplosivearmor",
+        "level": 1
       }
     ]
   }

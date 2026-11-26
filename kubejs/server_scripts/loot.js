@@ -175,6 +175,28 @@ LootJS.modifiers(event => {
             { item: 'ae2:drive', count: 1, chance: 0.4 },
             { item: 'ae2:energy_cell', count: 1, chance: 0.4 },
         ],
+        //WDA铸造厂
+        foundary1:[
+            {item:"tinkers_ingenuity:shine_gold_ingot",count:8,chance:0.75},
+            {item:"minecraft:iron_block",count:16,chance:0.5},
+            {item:"minecraft:gold_block",count:8,chance:0.5},
+            {item:"thermal:invar_block",count:8,chance:0.5},
+            {item:"thermal:constantan_block",count:8,chance:0.5},
+            {item:"tinkers_thinking:tinkers_bronze_block",count:8,chance:0.5},
+            {item:"thermal:bronze_block",count:8,chance:0.5},
+            {item:"create:brass_ingot",count:8,chance:0.5},
+        ],
+        foundary2:[
+            {item:"create:andesite_alloy_block",count:8,chance:0.5},
+            {item:"minecraft:netherite_block",count:1,chance:0.05},
+            {item:"create:basin",count:2,chance:0.25},
+            {item:"cti:hepatizon_casting_basin",count:4,chance:0.25},
+            {item:"cti:hepatizon_casting_table",count:4,chance:0.25},
+            {item:"cti:hepatizon_faucet",count:4,chance:0.25},
+            {item:"create:blaze_burner",count:4,chance:0.25},
+            {item:"create:blaze_cake",count:4,chance:0.25},
+            {item:"create:encased_fan",count:1,chance:0.25},
+        ]
 
     }
     function addLootToTable(LootTableID, lootEntries) {
@@ -209,6 +231,13 @@ LootJS.modifiers(event => {
     addLootToTable("aether:chests/dungeon/gold/gold_dungeon_reward", LootToLootTables.golden_dungeon_reward);
     addLootToTable("ad_astra:chests/village/moon/house", LootToLootTables.moonVillage);
     addLootToTable("ad_astra:chests/village/moon/blacksmith", LootToLootTables.moonVillage);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_treasure", LootToLootTables.foundary1);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_treasure", LootToLootTables.foundary2);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_passage_normal", LootToLootTables.foundary1);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_passage_exterior", LootToLootTables.foundary2);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_normal", LootToLootTables.foundary1);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_lava_pit", LootToLootTables.foundary2);
+    addLootToTable("dungeons_arise:chests/foundry/foundry_chains", LootToLootTables.foundary2);
 
 
     //全局战利品表(按照表移除,参照data/forge/globalxxxx那个)

@@ -8,4 +8,5 @@ ItemEvents.tooltip(event => {
     event.add("pneumaticcraft:safety_tube_module",Text.red("合成已被禁用，可在天境的小行星实验室中少量发现"))
     event.add("tinkerscalibration:iceland_spar_crystal","发现于霜原星深层地下")
     event.add("tinkers_thinking:chlorophyll_ore","常见于丛林浅层地下")
+    event.add("tinkers_ingenuity:shine_gold_ingot",Text.yellow("在地牢浮现之时的铸造厂结构被发现"))
 })

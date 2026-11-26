@@ -1,0 +1,26 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 250,
+      "fluid": "kubejs:fluid_petrotheum"
+    },
+    {
+      "amount": 250,
+      "fluid": "tconstruct:blazing_blood"
+    },
+    {
+      "amount": 90,
+      "fluid": "tinkers_reforged:blazium"
+    },
+    {
+      "amount": 90,
+      "fluid": "tinkers_reforged:kepu"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "fluid": "tinkers_reforged:tiberium"
+  },
+  "temperature": 2000
+}

@@ -1,0 +1,40 @@
+{
+  "perStat": {
+    "tconstruct:melee_harvest": [
+      {
+        "name": "cti:heatup",
+        "level": 1
+      },
+      {
+        "name": "cti:fiery_capable",
+        "level": 1
+      }
+    ],
+    "tconstruct:armor": [
+      {
+        "name": "cti:heatup",
+        "level": 1
+      },
+      {
+        "name": "cti:fiery_capable",
+        "level": 3
+      }
+    ],
+    "tinkers_ingenuity:laser_gun": [
+      {
+        "name": "cti:heatup",
+        "level": 1
+      },
+      {
+        "name": "cti:fiery_capable",
+        "level": 1
+      }
+    ],
+    "tinkers_ingenuity:curio": [
+        {
+        "name": "cti:shine_flame",
+        "level": 1
+      }
+    ]
+  }
+}

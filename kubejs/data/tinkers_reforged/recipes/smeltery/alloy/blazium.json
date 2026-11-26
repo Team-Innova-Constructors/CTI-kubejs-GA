@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 1000,
+      "fluid": "minecraft:lava"
+    },
+    {
+      "amount": 250,
+      "fluid": "tconstruct:magma"
+    },
+    {
+      "amount": 100,
+      "fluid": "tconstruct:molten_amethyst"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "fluid": "tinkers_reforged:blazium"
+  },
+  "temperature": 980
+}

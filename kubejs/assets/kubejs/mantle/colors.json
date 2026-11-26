@@ -40,8 +40,12 @@
     "unacceptable_weight":"#960069",
     "stellar_fiery":"#FFC5DA",
     "narrow_escape":"#42E2ED",
-    "turn_bad_to_blessing":"#D576DE"
-    
+    "turn_bad_to_blessing":"#D576DE",
+    "coronation_burnt":"#D2BDFF",
+    "heatup":"#FFEC6F",
+    "shine_flame":"#FFEC6F",
+    "thermal_unstable":"#819826",
+    "critical_boost_burnt":"#E5704A"
   },
   "modifier.etshtinker": {
     "swift_echo":"#68E9FF",

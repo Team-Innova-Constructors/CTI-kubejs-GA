@@ -2,38 +2,52 @@
   "default": [
     {
       "level": 1,
-      "name": "cti:supercrithit"
+      "name": "cti:critical_boost_burnt"
+    },
+    {
+      "level": 1,
+      "name": "cti:replaced_fiery"
     }
   ],
   "perStat": {
-    "tconstruct:maille": [
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "cti:critical_boost_burnt"
+      },
       {
         "level": 1,
-        "name": "tinkers_reforged:indirect_protection"
+        "name": "cti:replaced_fiery"
+      }
+    ],
+    "tconstruct:maille": [
+      {
+        "name": "cti:fiery_capable",
+        "level": 1
       }
     ],
     "tconstruct:plating_boots": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:indirect_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
       }
     ],
     "tconstruct:plating_chestplate": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:indirect_protection"
+        "name": "cti:fiery_capable",
+        "level": 4
       }
     ],
     "tconstruct:plating_helmet": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:indirect_protection"
+        "name": "cti:fiery_capable",
+        "level": 1
       }
     ],
     "tconstruct:plating_leggings": [
       {
-        "level": 1,
-        "name": "tinkers_reforged:indirect_protection"
+        "name": "cti:fiery_capable",
+        "level": 4
       }
     ]
   }

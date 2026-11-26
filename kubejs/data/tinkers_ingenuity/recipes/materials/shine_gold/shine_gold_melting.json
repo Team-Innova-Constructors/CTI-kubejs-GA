@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "tinkers_ingenuity:shine_gold_ingot"
+  },
+  "result": {
+    "fluid": "tinkers_ingenuity:molten_shine_gold",
+    "amount": 90
+  },
+  "temperature": 1490,
+  "time": 20
+}

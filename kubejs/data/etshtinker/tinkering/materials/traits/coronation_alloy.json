@@ -1,0 +1,66 @@
+{
+  "condition": {
+    "modid": "ad_astra",
+    "type": "forge:mod_loaded"
+  },
+  "default": [
+    {
+      "name": "etshtinker:plasmawaveslashmodifier",
+      "level": 1
+    },
+    {
+      "name": "cti:coronation_burnt",
+      "level": 1
+    },
+    {
+      "name": "cti:searing_blow",
+      "level": 1
+    }
+  ],
+  "perStat" : {
+    "tconstruct:limb": [
+      {
+        "name": "etshtinker:plasmarrow",
+        "level": 1
+      }
+    ],
+    "tconstruct:grip": [
+      {
+        "name": "etshtinker:plasmarrow",
+        "level": 1
+      }
+    ],
+    "etshtinker:ionizer": [
+      {
+        "name": "etshtinker:plasmaenhance",
+        "level": 1
+      },
+      {
+        "name": "cti:coronation_burnt",
+        "level": 1
+      },
+      {
+        "name": "cti:searing_blow",
+        "level": 1
+      }
+    ],
+    "etshtinker:plasma_generator": [
+      {
+        "name": "etshtinker:flexible_blade",
+        "level": 1
+      },
+      {
+        "name": "etshtinker:plasmawaveslashmodifier",
+        "level": 1
+      },
+      {
+        "name": "cti:coronation_burnt",
+        "level": 1
+      },
+      {
+        "name": "cti:searing_blow",
+        "level": 1
+      }
+    ]
+  }
+}
