@@ -45,7 +45,8 @@
     "heatup":"#FFEC6F",
     "shine_flame":"#FFEC6F",
     "thermal_unstable":"#819826",
-    "critical_boost_burnt":"#E5704A"
+    "critical_boost_burnt":"#E5704A",
+    "fiery_slash":"#E35336"
   },
   "modifier.etshtinker": {
     "swift_echo":"#68E9FF",

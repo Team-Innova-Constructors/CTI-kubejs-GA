@@ -6,16 +6,12 @@
         "level": 1
       },
       {
-        "name": "cti:replaced_conducting",
-        "level": 2
-      },
-      {
-        "name": "cti:high_heat",
-        "level": 3
-      },
-      {
-        "name": "tconstruct:autosmelt",
+        "name": "cti:fiery_slash",
         "level": 1
+      },
+      {
+        "name": "cti:replaced_fiery",
+        "level": 3
       }
     ],
     "tconstruct:handle": [

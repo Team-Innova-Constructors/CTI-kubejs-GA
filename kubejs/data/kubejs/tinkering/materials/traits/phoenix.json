@@ -1,20 +1,58 @@
 {
   "default": [
-    {
+      {
         "name": "cti:ambrosium_powered",
         "level": 1
-    },
-    {
-      "name": "cti:reborn",
-      "level": 1
-    },
-    {
-      "name": "cti:phoenix",
-      "level": 1
-    },
-    {
+      },
+      {
+        "name": "cti:replaced_heat_sword",
+        "level": 2
+      },
+      {
+        "name": "cti:replaced_fiery",
+        "level": 4
+      },
+      {
         "name": "cti:the_relic",
         "level": 1
       }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "name": "cti:ambrosium_powered",
+        "level": 1
+      },
+      {
+        "name": "cti:fiery_slash",
+        "level": 2
+      },
+      {
+        "name": "cti:replaced_fiery",
+        "level": 4
+      },
+      {
+        "name": "cti:the_relic",
+        "level": 1
+      }
+    ],
+    "tconstruct:armor": [
+      {
+        "name": "cti:ambrosium_powered",
+        "level": 1
+      },
+      {
+        "name": "cti:reborn",
+        "level": 1
+      },
+      {
+        "name": "cti:phoenix",
+        "level": 1
+      },
+      {
+        "name": "cti:the_relic",
+        "level": 1
+      }
+    ]
+  }
 }
