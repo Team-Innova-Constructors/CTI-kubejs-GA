@@ -262,7 +262,7 @@
     "item.cti.advanced_output_augment": "高级深度催化器",
     "item.kubejs.phytogro_zero":"植育零号",
     "item.kubejs.broken_victory_medal":"<碎裂>胜利奖牌",
-    "item.kubejs.sentrite":"纯化哨石",
+    "item.kubejs.sentrite":"纯化岗哨石",
     "item.kubejs.unipolar_magnet_shard":"单极磁石小块",
 
     "item.ae2wtlib.quantum_bridge_card": "量子桥卡",
@@ -363,7 +363,7 @@
     "material.kubejs.star_alloy.flavor": "馈赠，或是灾祸？",
     "material.kubejs.star_alloy.encyclopedia": "天空中的繁星化作了这一小块金属。",
 
-    "material.kubejs.sentrite": "哨石",
+    "material.kubejs.sentrite": "岗哨石",
     "material.kubejs.sentrite.flavor": "滑行魔石与它的迷宫的重要组成部分",
     "material.kubejs.sentrite.encyclopedia": "介于金属和岩石之间的材料，硬且坚固。",
 
@@ -403,7 +403,7 @@
     "material.kubejs.sturdy_sheet.flavor": "千锤万击和烈焰血的力量蕴含其中",
     "material.kubejs.sturdy_sheet.encyclopedia": "虽然烈焰血和锻打强化了他,但是他本质上还是很脆，小心扎到手",
     
-    "material.kubejs.refined_sentrite": "精炼哨石",
+    "material.kubejs.refined_sentrite": "岗哨石贝塔",
     "material.kubejs.refined_sentrite.flavor": "哨石中的精华组分",
     "material.kubejs.refined_sentrite.encyclopedia": "比钢更坚韧，可惜由于硬度不够而不能用于打造武器。",
 
@@ -471,7 +471,7 @@
 
     "item.aether_redux.raw_gravitite": "粗重力晶",
     "item.aether_redux.raw_veridium": "粗实金",
-    "item.aether_redux.refined_sentrite": "精炼哨石",
+    "item.aether_redux.refined_sentrite": "岗哨石贝塔",
     "item.aether_redux.sentry_chip": "哨卫石AI芯片",
     "item.aether_redux.gravitite_ingot": "小块重力晶",
     "item.aether_redux.veridium_ingot": "实金锭",

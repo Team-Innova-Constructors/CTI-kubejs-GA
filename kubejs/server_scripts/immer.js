@@ -128,5 +128,6 @@ ServerEvents.recipes(event => {
     event.recipes.immersiveengineering.arc_furnace('4x kubejs:silicon_carbide', 'kubejs:pure_silicon', ['#forge:dusts/coal'])
     event.recipes.immersiveengineering.arc_furnace('2x kubejs:silicon_carbide', '#forge:silicon', ['#forge:dusts/coal'])
     event.recipes.immersiveengineering.arc_furnace('kubejs:silicon_carbide', '#forge:sand', ['#forge:dusts/coal'])
+    event.recipes.immersiveengineering.arc_furnace('2x aether_redux:refined_sentrite','kubejs:sentrite',['thermal:steel_dust','#thermal:glass/hardened'])
 
 })
