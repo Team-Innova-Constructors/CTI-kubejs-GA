@@ -17,6 +17,24 @@
         "level": 2,
         "name": "cti:arrogant_person"
       }
+    ],
+    "tconstruct:maille": [
+      {
+        "name": "cti:elemental_release",
+        "level": 2
+      },
+      {
+        "name": "cti:insatiable_digest",
+        "level": 1
+      },
+      {
+        "level": 1,
+        "name": "cti:industrial_armor"
+      },
+      {
+        "level": 2,
+        "name": "cti:arrogant_person"
+      }
     ]
   }
 }
