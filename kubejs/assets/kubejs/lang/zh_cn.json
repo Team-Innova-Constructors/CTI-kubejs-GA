@@ -31,10 +31,10 @@
 
     "fluid.kubejs.molten_veridium": "熔融实金",
     "fluid.kubejs.molten_gravitite": "熔融重力晶",
-    "fluid.kubejs.molten_sentrite": "熔融哨石",
+    "fluid.kubejs.molten_sentrite": "熔融岗哨石",
     "fluid.kubejs.molten_phoenix": "熔融凤凰",
     "fluid.kubejs.molten_valkyrie": "熔融女武神",
-    "fluid.kubejs.molten_refined_sentrite": "熔融精炼哨石",
+    "fluid.kubejs.molten_refined_sentrite": "熔融岗哨石贝塔",
 
     "fluid.kubejs.redstone_additive": "红石添加剂",
     "fluid.kubejs.obsidian_additive": "黑曜石添加剂",
@@ -62,10 +62,10 @@
     "item.kubejs.ribs":"排骨",
     "item.kubejs.molten_veridium_bucket":"熔融实金桶",
     "item.kubejs.molten_gravitite_bucket":"熔融重力晶桶",
-    "item.kubejs.molten_sentrite_bucket":"熔融哨石桶",
+    "item.kubejs.molten_sentrite_bucket":"熔融岗哨石桶",
     "item.kubejs.molten_phoenix_bucket":"熔融凤凰桶",
     "item.kubejs.molten_valkyrie_bucket":"熔融女武神桶",
-    "item.kubejs.molten_refined_sentrite_bucket":"熔融精炼哨石桶",
+    "item.kubejs.molten_refined_sentrite_bucket":"熔融岗哨石贝塔桶",
     
     "item.kubejs.redstone_additive_bucket":"红石添加剂桶",
     "item.kubejs.obsidian_additive_bucket":"黑曜石添加剂桶",

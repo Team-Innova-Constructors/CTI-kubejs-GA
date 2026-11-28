@@ -282,4 +282,21 @@ ServerEvents.recipes(event => {
         })
     
     event.recipes.create.item_application("expatternprovider:wireless_connect",["kubejs:wireless_connect_broken","kubejs:valkyrie_ingot"])
+
+    event.recipes.createMechanicalCrafting("cti:meteorium_plane", [
+        'A       D',
+        '         ',
+        '         ',
+        '         ',
+        '         ',
+        '         ',
+        '         ',
+        '         ',
+        'B       C'
+    ], {
+        B: "ae2:annihilation_plane",
+        C: "immersiveengineering:plate_duroplast",
+        D: "aether:aerogel",
+        A: "kubejs:meteorium_ingot"
+    })
 })
