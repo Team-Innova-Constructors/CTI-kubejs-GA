@@ -812,36 +812,6 @@ ServerEvents.recipes(event => {
         }
     })
     event.custom({
-        "type": "tconstruct:modifier",
-        "allow_crystal": false,
-        "inputs": [
-            {
-                "item": "aether:lightning_knife",
-            },
-            {
-                "item": "botania:thunder_sword",
-            },
-            {
-                "item": "aether:valkyrie_lance",
-            },
-            {
-                "item": "aether_redux:sentry_chip",
-            },
-            {
-                "item": "aether_redux:sentry_chip",
-            }
-
-        ],
-        "level": 3,
-        "result": "etshtinker:echo_slash",
-        "slots": {
-            "upgrades": 1
-        },
-        "tools": {
-            "item": "etshtinker:constrained_plasma_saber"
-        }
-    })
-    event.custom({
         "type": "tconstruct:modifier_salvage",
         "modifier": "etshtinker:echo_slash",
         "slots": {

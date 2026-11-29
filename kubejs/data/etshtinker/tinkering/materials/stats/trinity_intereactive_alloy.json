@@ -14,9 +14,9 @@
     },
     "tconstruct:binding": {},
     "tconstruct:handle": {
-      "durability": 0.33,
-      "mining_speed": 333.33,
-      "melee_speed": 33.33,
+      "durability": 3.33,
+      "mining_speed": 3.33,
+      "melee_speed": 0.33,
       "melee_damage": 3.33
     },
     "tconstruct:head": {
@@ -27,7 +27,7 @@
     },
     "tconstruct:limb": {
       "durability": 33333,
-      "draw_speed": 3.33,
+      "draw_speed": 0.33,
       "velocity": 3.33,
       "accuracy": 3.33
     },
