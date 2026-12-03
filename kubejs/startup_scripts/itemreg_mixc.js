@@ -102,4 +102,8 @@ StartupEvents.registry("item",event=>{
     event.create("hydra_scale_beta","basic")
     event.create("tungsten_carbide_powder","basic")
     event.create("raw_tungsten_steel","basic")
+
+    for(let entry of salts){
+        event.create(entry.id).color(0,entry.color).displayName(entry.name).texture('mekanism:item/salt')
+    }
 })

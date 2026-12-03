@@ -8,8 +8,7 @@ ServerEvents.recipes(event => {
   //聚变
   event.replaceInput({id:'mekanismgenerators:reactor/controller'}, 'mekanism:ultimate_control_circuit','mekaevolution:infinite_control_circuit')
   event.replaceInput({id:'mekanismgenerators:reactor/port'}, 'mekanism:ultimate_control_circuit','mekaevolution:infinite_control_circuit')
-  //电解核心
-  event.replaceInput({id:'mekanism:electrolytic_core'}, '#forge:dusts/osmium','kubejs:compressed_hardlead')
+  
   event.replaceInput({id:'mekanism:module_elytra_unit'}, 'mekanism:pellet_antimatter','etshtinker:electronium')
   //钛，矿渣相关
   event.recipes.mekanismCrushing('immersiveengineering:slag_gravel', '#forge:slag')

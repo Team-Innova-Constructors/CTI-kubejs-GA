@@ -1,0 +1,65 @@
+ServerEvents.recipes(event=>{
+    event.recipes.cti.electrolyser_anode(
+        Fluid.of('minecraft:water',100),
+        [
+            Fluid.of("mekanism:oxygen",100),
+            Fluid.of("mekanism:heavy_water",1)
+        ],
+        1,1000
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of('minecraft:water',100),
+        [
+            Fluid.of("mekanism:hydrogen",200),
+            Fluid.of("mekanism:heavy_water",1)
+        ],
+        1,1000
+    )
+    event.recipes.cti.electrolyser_anode(
+        Fluid.of("mekanism:heavy_water",2),
+        [
+            Fluid.of("mekanism:oxygen",10),
+        ],
+        4,2000
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("mekanism:heavy_water",2),
+        [
+            Fluid.of("mekanismgenerators:deuterium",20),
+        ],
+        4,2000
+    )
+
+    event.recipes.cti.electrolyser_electrode_wear(
+        "immersiveengineering:ingot_hop_graphite",
+        96,128,
+        Item.of("immersiveengineering:dust_hop_graphite").withChance(0.65),
+        'immersiveengineering:dust_hop_graphite'
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        '#forge:wires/iron',
+        4,32,
+        Item.of("thermal:slag").withChance(0.75),
+        Item.of("thermal:iron_dust").withChance(0.5)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        '#forge:wires/copper',
+        6,16,
+        Item.of("thermal:slag").withChance(0.75),
+        Item.of("thermal:copper_dust").withChance(0.5)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "mekanism:alloy_infused",
+        32,64,
+        Item.of("minecraft:redstone").withChance(1),
+        Item.of("minecraft:iron_ingot").withChance(1)
+    )
+
+    event.recipes.cti.electrolyser_electroplating(
+        Fluid.of("tconstruct:molten_diamond",100),
+        "anode",
+        "mekanism:alloy_infused",
+        "mekanism:alloy_reinforced"
+    )
+
+})

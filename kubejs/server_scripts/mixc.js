@@ -982,4 +982,47 @@ ServerEvents.recipes(event => {
         B: "etshtinker:hardlead_plate",
         C: 'cloudertinker:hydra_scale'
     })
+
+    event.shaped(Item.of("cti:electrolyser_anode_controller", 1), [
+        'A',
+        'C',
+        'A'
+    ], {
+        A: "mekanism:electrolytic_core",
+        C: "cti:silicated_bricks"
+    })
+    event.shaped(Item.of("cti:electrolyser_cathode_controller", 1), [
+        'ACA'
+    ], {
+        A: "mekanism:electrolytic_core",
+        C: "cti:silicated_bricks"
+    })
+    event.shapeless('cti:constrained_silicated_drain',["cti:silicated_drain","ae2:calculation_processor","ae2:engineering_processor","ae2:logic_processor"])
+    event.shaped(Item.of("cti:silicated_energy_storage", 1), [
+        ' AB',
+        'ACA',
+        'BA '
+    ], {
+        A: "minecraft:copper_ingot",
+        B: "thermal:rf_coil",
+        C: "cti:silicated_bricks"
+    })
+    event.shaped(Item.of("cti:reinforced_silicated_energy_storage", 1), [
+        ' AB',
+        'ACA',
+        'BA '
+    ], {
+        A: "thermal:signalum_ingot",
+        B: "thermal:rf_coil",
+        C: "cti:silicated_bricks"
+    })
+    event.shaped(Item.of("cti:silicated_electron_port", 1), [
+        'A ',
+        'CB',
+        'A '
+    ], {
+        A: "immersiveengineering:wirecoil_electrum",
+        B: 'immersiveengineering:connector_mv',
+        C: "cti:silicated_bricks"
+    })
 })
