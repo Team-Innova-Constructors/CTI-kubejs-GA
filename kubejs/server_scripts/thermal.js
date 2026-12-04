@@ -138,6 +138,7 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.centrifuge(['immersiveengineering:dust_sulfur','2x thermal:niter_dust', 'mekanism:dust_charcoal'], '4x minecraft:gunpowder').energy(10000)
   event.recipes.thermal.centrifuge([Item.of('kubejs:crystal_slag').withChance(0.7), Item.of('kubejs:metal_slag').withChance(0.7), Item.of('kubejs:mineral_slag').withChance(0.6)],'kubejs:enriched_slag').energy(10000)
   event.recipes.thermal.centrifuge([Item.of('thermal:silver_dust').withChance(7.5), Item.of('mekanism:dust_osmium').withChance(6.5)], 'kubejs:dense_slag').energy(12000)
+  event.recipes.thermal.centrifuge(["tconstruct:seared_ingot_tank",Item.of(getSolidSalt(saltProperties.CoO.id),4),Item.of(getSolidSalt(saltProperties.Li2O.id),8),Item.of("kubejs:graphene",16)],'cti:li_co_battery_used')
   //催化剂
   event.recipes.thermal.insolator_catalyst('kubejs:phytogro_zero').primaryMod(4.0).secondaryMod(2.0).energyMod(0.6).minChance(0.0).useChance(0.1)
   event.recipes.thermal.pulverizer_catalyst('kubejs:dust_petrotheum').primaryMod(2.5).secondaryMod(2.0).energyMod(0.9).minChance(0.05).useChance(0.25)

@@ -20,8 +20,8 @@ ServerEvents.recipes(event => {
     event.recipes.create.mixing(Fluid.of('kubejs:obsidian_additive').withAmount(500), [Fluid.of('immersiveengineering:phenolic_resin').withAmount(500), '32x create:powdered_obsidian']).superheated()
 
     event.recipes.create.mixing('2x tinkers_reforged:ferobolt_ingot', [Fluid.of('immersiveengineering:phenolic_resin').withAmount(500),'cyclic:gem_amber','cyclic:gem_obsidian','createutilities:polished_amethyst','powah:crystal_spirited' ,'6x tinkerscalibration:titanium_ingot']).superheated()
-
     event.recipes.create.mixing(Item.of('ae2:fluix_crystal', 32), ['12x minecraft:quartz', '12x ae2:charged_certus_quartz_crystal', Fluid.of('thermal:redstone').withAmount(1000)])
+    event.recipes.create.compacting('cti:li_co_battery',[Item.of("mekanism:dust_lithium",8),Item.of(getSolidSalt(saltProperties.LiCoO2.id),8),Item.of("kubejs:graphene",16),"tconstruct:seared_ingot_tank"])
     //烈光合金部件
     event.recipes.create.deploying([Item.of('tconstruct:helmet_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:chestplate_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:leggings_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:boots_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('etshtinker:ionizer', '{Material:"cti:xenoglarium"}').withChance(0.05), Item.of('etshtinker:plasma_generator', '{Material:"cti:xenoglarium"}').withChance(0.05)], ['etshtinker:stellaralloy', 'cti:xenoglarium_ingot'])
     event.recipes.create.deploying([Item.of('solidarytinker:mining_core', '{Material:"tconstruct:ancient_hide"}')], ['mekanism:alloy_atomic', 'minecraft:netherite_scrap'])

@@ -179,6 +179,6 @@ StartupEvents.registry("fluid",event=>{
 
     for(let entry of salts){
         createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])
-        createThinFluidWithName(["aqueous_"+entry.id,entry.color,1273,entry.name+"水溶液"])
+        if (entry.soluble) createThinFluidWithName(["aqueous_"+entry.id,entry.color,1273,entry.name+"水溶液"])
     }
 })

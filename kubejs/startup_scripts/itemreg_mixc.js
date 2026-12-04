@@ -102,6 +102,7 @@ StartupEvents.registry("item",event=>{
     event.create("hydra_scale_beta","basic")
     event.create("tungsten_carbide_powder","basic")
     event.create("raw_tungsten_steel","basic")
+    event.create("no_wear_product").displayName("没有损坏产物").texture('minecraft:item/barrier')
 
     for(let entry of salts){
         event.create(entry.id).color(0,entry.color).displayName(entry.name).texture('mekanism:item/dust_fluorite')
