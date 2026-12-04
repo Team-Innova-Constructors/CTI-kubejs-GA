@@ -104,6 +104,10 @@ StartupEvents.registry("item",event=>{
     event.create("raw_tungsten_steel","basic")
 
     for(let entry of salts){
-        event.create(entry.id).color(0,entry.color).displayName(entry.name).texture('mekanism:item/salt')
+        event.create(entry.id).color(0,entry.color).displayName(entry.name).texture('mekanism:item/dust_fluorite')
+    }
+
+    for(let entry of metal_list){
+        event.create("refined_raw_"+entry.id).color(0,entry.color).displayName("精炼"+entry.name+"矿").texture("mekanism:item/clump_lead")
     }
 })
