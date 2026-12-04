@@ -124,8 +124,22 @@ StartupEvents.registry("fluid",event=>{
         newFluidAttributes.tickDelay(20);
         newFluid.attributes = newFluidAttributes;
     }
+    function createFluidWithName([name,color,temp,dsname]) {
+        let newFluid = event.create(name).thickTexture(color).bucketColor(color).temperature(temp).displayName(dsname)
+        let newFluidAttributes = newFluid.createAttributes();
+        newFluidAttributes.dropOff(2);
+        newFluidAttributes.tickDelay(20);
+        newFluid.attributes = newFluidAttributes;
+    }
     function createThinFluid([name,color,temp]) {
         let newFluid = event.create(name).thinTexture(color).bucketColor(color).temperature(temp).displayName(name)
+        let newFluidAttributes = newFluid.createAttributes();
+        newFluidAttributes.dropOff(2);
+        newFluidAttributes.tickDelay(20);
+        newFluid.attributes = newFluidAttributes;
+    }
+    function createThinFluidWithName([name,color,temp,dsname]) {
+        let newFluid = event.create(name).thinTexture(color).bucketColor(color).temperature(temp).displayName(dsname)
         let newFluidAttributes = newFluid.createAttributes();
         newFluidAttributes.dropOff(2);
         newFluidAttributes.tickDelay(20);
@@ -161,4 +175,10 @@ StartupEvents.registry("fluid",event=>{
     createThinFluid(["dme",0x78b3ff,30])
     createThinFluid(["hcho",0xd8ffbe,30])
     createThinFluid(["molten_absorption_boost",0xffff00,20])
+    createFluidWithName(["molten_sodium_chloride",0xEAE5B8,1273,"熔融氯化钠"])
+
+    for(let entry of salts){
+        createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])
+        if (entry.soluble) createThinFluidWithName(["aqueous_"+entry.id,entry.color,1273,entry.name+"水溶液"])
+    }
 })

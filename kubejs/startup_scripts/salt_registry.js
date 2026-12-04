@@ -1,0 +1,32 @@
+let salts = [
+    {
+        id:"lithium_chloride",
+        name:"氯化锂",
+        color:0xA8C5EA,
+        soluble:true
+    },
+    {
+        id:"cobalt_oxide",
+        name:"氧化钴(III)",
+        color:0x0F1133,
+        soluble:false
+    },
+    {
+        id:"lithium_oxide",
+        name:"氧化锂",
+        color:0xB7DBFF,
+        soluble:false
+    },
+    {
+        id:"lithium_cobalt_oxides",
+        name:"钴酸锂",
+        color:0x1E192E,
+        soluble:false
+    },
+    {
+        id:"cobalt_monoxide",
+        name:"氧化钴(II)",
+        color:0x3E84FF,
+        soluble:false
+    },
+]
