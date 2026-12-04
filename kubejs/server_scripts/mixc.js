@@ -246,6 +246,19 @@ ServerEvents.recipes(event => {
         }
     )
 
+    event.shaped(Item.of('cti_integration:base_unit', 1), [
+            'BBB',
+            'BAB',
+            'CDC'
+        ],
+        {
+            B: 'thermal:steel_ingot',
+            C: 'thermal:rf_coil',
+            A: 'powah:blank_card',
+            D: 'thermal:rf_coil'
+        }
+    )
+
     //中子转换
     event.shapeless(Item.of('avaritia:neutron_ingot', 9), [
             'avaritia:neutron',

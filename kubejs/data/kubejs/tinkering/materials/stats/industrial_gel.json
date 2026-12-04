@@ -43,6 +43,17 @@
         "durability": 4330,
         "knockback_resistance": 0.1,
         "toughness": 15
-      }
+      },
+      "solidarytinker:soulge_heart": {
+      "detection_range": 40,
+      "exert_times": 60,
+      "attack_frequency": 11,
+      "kill_threshold": 0.35
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 65,
+      "perception_count": 8,
+      "perception_cooldown": 9
+    }
     }
   }

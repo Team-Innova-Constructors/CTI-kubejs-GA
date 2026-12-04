@@ -30,6 +30,17 @@
       "durability": 1.1,
       "accuracy": 0.2,
       "melee_damage": 7.0
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 40,
+      "exert_times": 60,
+      "attack_frequency": 10,
+      "kill_threshold": 0.23
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 28,
+      "perception_count": 8,
+      "perception_cooldown": 8
     }
   }
 }

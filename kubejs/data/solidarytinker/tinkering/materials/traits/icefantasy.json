@@ -54,6 +54,10 @@
         "level": 1
       },
       {
+        "name": "cti:full",
+        "level": 1
+      },
+      {
         "name": "cti:shadow_of_vigrid",
         "level": 5
       },
@@ -77,6 +81,10 @@
       },
       {
         "name": "cti:deepoceanecho",
+        "level": 1
+      },
+      {
+        "name": "cti:full",
         "level": 1
       },
       {
@@ -135,6 +143,10 @@
     "tinkers_ingenuity:curio": [
       {
         "name": "solidarytinker:deepoceanchew",
+        "level": 1
+      },
+      {
+        "name": "cti:full",
         "level": 1
       },
       {

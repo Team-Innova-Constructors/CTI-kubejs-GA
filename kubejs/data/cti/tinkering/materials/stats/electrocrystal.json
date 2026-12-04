@@ -23,6 +23,17 @@
       "melee_attack": 47.5,
       "mining_speed": 6.5,
       "mining_tier": "minecraft:netherite"
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 65,
+      "exert_times": 60,
+      "attack_frequency": 8,
+      "kill_threshold": 0.35
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 60,
+      "perception_count": 22,
+      "perception_cooldown": 15
     }
   }
 }

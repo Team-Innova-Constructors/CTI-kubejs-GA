@@ -29,6 +29,10 @@
         "name": "solidarytinker:clean",
         "level": 1
       },
+       {
+        "name": "cti:full",
+        "level": 1
+    },
       {
         "name": "cti:shadow_of_vigrid",
         "level": 100

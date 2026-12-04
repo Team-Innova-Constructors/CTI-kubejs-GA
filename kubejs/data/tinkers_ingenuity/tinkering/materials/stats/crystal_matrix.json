@@ -57,6 +57,17 @@
     "tinkers_ingenuity:laser_medium": {
       "laser_range": 30,
       "cooldown": 0.2
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 40,
+      "exert_times": 60,
+      "attack_frequency": 8,
+      "kill_threshold": 0.38
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 70,
+      "perception_count": 9,
+      "perception_cooldown": 9
     }
   }
 }

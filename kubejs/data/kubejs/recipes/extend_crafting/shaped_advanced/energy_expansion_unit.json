@@ -1,0 +1,42 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "CDEDC",
+    "FGHGF",
+    "CIEIC",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:tungsten_steel_ingot"
+    },
+    "B": {
+      "item": "solidarytinker:extremelycoldsteel_ingot"
+    },
+    "C": {
+      "item": "immersivepetroleum:paraffin_wax"
+    },
+    "D": {
+      "item": "cti_integration:refined_graphite"
+    },
+    "E": {
+      "item": "immersivepetroleum:petcoke_dust"
+    },
+    "F": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "G": {
+      "item": "thermal:rf_coil"
+    },
+    "H": {
+      "item": "cti_integration:base_unit"
+    },
+    "I": {
+      "item": "kubejs:pyrocrystal"
+    }
+  },
+  "result": {
+    "item": "cti_integration:combustion_energy_expansion_unit"
+  }
+}

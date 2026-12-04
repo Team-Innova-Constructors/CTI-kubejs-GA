@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.refinery([Item.of('thermal:tar').withChance(1.25), Fluid.of('thermal:refined_fuel', 200)], Fluid.of('thermal:heavy_oil', 200))
   event.recipes.thermal.refinery([Item.of('minecraft:honeycomb').withChance(0.75), Fluid.of('cofh_core:honey', 500)], Fluid.of('kubejs:royal_jelly', 250))
   event.recipes.thermal.refinery([Item.of('kubejs:stable_slag').withChance(1.15), Fluid.of('tinkerscalibration:moltentitanium', 180)], Fluid.of('kubejs:used_lava', 200)).energy(25000)
-  event.recipes.thermal.refinery([Fluid.of('kubejs:co2',1000), Fluid.of("mekanism:hydrogen", 1000)], Fluid.of('kubejs:water_gas', 1000)).energy(15000)
+  event.recipes.thermal.refinery([Fluid.of('kubejs:co2',800), Fluid.of("mekanism:hydrogen", 800)], Fluid.of('kubejs:water_gas', 2000)).energy(15000)
   //结晶器
   event.recipes.thermal.crystallizer('2x obscure_api:astral_dust', ['obscure_api:astral_dust', Fluid.of('manaliquidizer:mana_fluid', 16000)]).energy(10000)
   event.recipes.thermal.crystallizer('6x mekanism:fluorite_gem', ['mekanism:fluorite_gem', Fluid.of('kubejs:crystal_growth', 100)]).energy(2000)

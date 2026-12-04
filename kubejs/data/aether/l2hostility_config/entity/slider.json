@@ -49,6 +49,11 @@
           "free": 4,
           "min": 4,
           "trait": "l2hostility:protection"
+        },
+        {
+          "free": 1,
+          "min": 1,
+          "trait": "l2hostility:ejian"
         }
       ]
     }

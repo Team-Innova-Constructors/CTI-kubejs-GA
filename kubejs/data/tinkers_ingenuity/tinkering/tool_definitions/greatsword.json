@@ -45,7 +45,7 @@
     {
       "type": "tconstruct:multiply_stats",
       "multipliers": {
-        "tconstruct:attack_speed": 0.75,
+        "tconstruct:attack_speed": 0.8,
         "tconstruct:attack_damage": 1.4,
         "tconstruct:durability": 1.8
       }

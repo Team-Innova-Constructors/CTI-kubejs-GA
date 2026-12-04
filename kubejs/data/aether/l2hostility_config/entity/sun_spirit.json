@@ -65,6 +65,11 @@
           "free": 5,
           "min": 5,
           "trait": "l2hostility:grenade"
+        },
+        {
+          "free": 1,
+          "min": 1,
+          "trait": "l2hostility:ejian"
         }
       ]
     }

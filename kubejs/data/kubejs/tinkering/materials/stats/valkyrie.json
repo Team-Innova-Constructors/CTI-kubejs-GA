@@ -1,30 +1,30 @@
 {
-    "stats": {
-      "tconstruct:binding": {},
-      "tconstruct:handle": {
-        "durability": 0.75,
-        "melee_damage": 1.0,
-        "melee_speed": 0.75,
-        "mining_speed": 0.75
-      },
-      "tconstruct:head": {
-        "durability": 2500,
-        "melee_attack": 29.0,
-        "mining_speed": 4.5,
-        "mining_tier": "minecraft:netherite"
-      },
-      "tconstruct:grip": {
-        "accuracy": 0.05,
-        "durability": 0.75,
-        "melee_damage": 10.0
-      },
-      "tconstruct:limb": {
-        "accuracy": 0.2,
-        "draw_speed": 0.25,
-        "durability": 2500,
-        "velocity": 1.75
-      },
-      "etshtinker:fluid_chamber": {
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": 0.75,
+      "melee_damage": 1.0,
+      "melee_speed": 0.75,
+      "mining_speed": 0.75
+    },
+    "tconstruct:head": {
+      "durability": 2500,
+      "melee_attack": 29.0,
+      "mining_speed": 4.5,
+      "mining_tier": "minecraft:netherite"
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.05,
+      "durability": 0.75,
+      "melee_damage": 10.0
+    },
+    "tconstruct:limb": {
+      "accuracy": 0.2,
+      "draw_speed": 0.25,
+      "durability": 2500,
+      "velocity": 1.75
+    },
+    "etshtinker:fluid_chamber": {
       "fluid_capacity": 120000
     },
     "etshtinker:ionizer": {
@@ -37,6 +37,17 @@
       "criticalrate": 0.67,
       "fluidefficiency": 2.0,
       "slash_color": 2
-    }
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 60,
+      "exert_times": 40,
+      "attack_frequency": 8,
+      "kill_threshold": 0.35
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 60,
+      "perception_count": 25,
+      "perception_cooldown": 15
     }
   }
+}

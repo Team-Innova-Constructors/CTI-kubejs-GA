@@ -24,7 +24,7 @@
     "tconstruct:handle": {
       "durability": 1.8,
       "melee_damage": 1.5,
-      "melee_speed": 2.4,
+      "melee_speed": 1.05,
       "mining_speed": 1.5
     },
     "tconstruct:head": {

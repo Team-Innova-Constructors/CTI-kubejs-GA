@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
             "tag": "kubejs:ch3oh"
         },
         "catalyst": {
-            "item": 'tinkerscalibration:corundum'
+            "item": 'aether:zanite_gemstone'
         },
         "result": {
             "amount": 50,

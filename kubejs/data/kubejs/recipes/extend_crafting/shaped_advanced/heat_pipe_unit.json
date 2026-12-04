@@ -1,0 +1,39 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "CDEDC",
+    "FGHGF",
+    "CDEDC",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "tconstruct:hepatizon_ingot"
+    },
+    "B": {
+      "item": "solidarytinker:extremelycoldsteel_ingot"
+    },
+    "C": {
+      "item": "immersivepetroleum:paraffin_wax"
+    },
+    "D": {
+      "item": "kubejs:compressed_hardlead"
+    },
+    "E": {
+      "item": "etshtinker:activated_chroma_plate"
+    },
+    "F": {
+      "item": "mekanism:advanced_control_circuit"
+    },
+    "G": {
+      "item": "thermal:rf_coil"
+    },
+    "H": {
+      "item": "cti_integration:base_unit"
+    }
+  },
+  "result": {
+    "item": "cti_integration:combustion_heat_pipe_unit"
+  }
+}

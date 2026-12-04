@@ -1,0 +1,39 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "CDEDC",
+    "FGHGF",
+    "CDEDC",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "thermal:steel_plate"
+    },
+    "B": {
+      "item": "solidarytinker:extremelycoldsteel_ingot"
+    },
+    "C": {
+      "item": "immersivepetroleum:paraffin_wax"
+    },
+    "D": {
+      "item": "pneumaticcraft:plastic"
+    },
+    "E": {
+      "item": "immersiveengineering:plate_duroplast"
+    },
+    "F": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "G": {
+      "item": "thermal:rf_coil"
+    },
+    "H": {
+      "item": "cti_integration:base_unit"
+    }
+  },
+  "result": {
+    "item": "cti_integration:combustion_paraffin_unit"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": 1.38,
+      "mining_speed": 0.2,
+      "melee_speed": 0.95,
+      "melee_damage": 0.85
+    },
+    "tconstruct:head": {
+      "durability": 1500,
+      "mining_speed": 7.5,
+      "mining_tier": "minecraft:netherite",
+      "melee_attack": 5.5
+    },
+    "tconstruct:limb": {
+      "durability": 1500,
+      "draw_speed": 0.1,
+      "velocity": 0.05,
+      "accuracy": 0.1
+    },
+    "tconstruct:grip": {
+      "durability": 0.2,
+      "accuracy": 0.1,
+      "melee_damage": 5.2
+    },
+    "tconstruct:maille": {},
+    "tconstruct:plating_boots": {
+      "armor": 5.0,
+      "durability": 1320,
+      "knockback_resistance": 0.1,
+      "toughness": 4
+    },
+    "tconstruct:plating_chestplate": {
+      "armor": 10.0,
+      "durability": 1440,
+      "knockback_resistance": 0.1,
+      "toughness": 4
+    },
+    "tconstruct:plating_helmet": {
+      "armor": 6.0,
+      "durability": 1260,
+      "knockback_resistance": 0.1,
+      "toughness": 4
+    },
+    "tconstruct:plating_leggings": {
+      "armor": 9.0,
+      "durability": 1380,
+      "knockback_resistance": 0.1,
+      "toughness": 4
+    },
+    "tconstruct:plating_shield": {
+      "durability": 1500,
+      "knockback_resistance": 0.1,
+      "toughness": 4
+    },
+    "tinkersinnovation:shield_plate": {
+      "durability": 1500,
+      "armor": 9.0,
+      "toughness": 4.0,
+      "knockback_resistance": 0.1,
+      "block_amount": 0.1,
+      "shield_amount": 80
+    },
+    "tinkersinnovation:bomb_core": {
+      "durability": 0.2,
+      "bomb_radius": 5,
+      "velocity": 0.05,
+      "accuracy": 0.1
+    },
+    "tinkersinnovation:bomb_shell": {
+      "durability": 1500,
+      "piece_count": 5,
+      "piece_damage": 2.5,
+      "melee_range_damage": 5.2
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 40,
+      "exert_times": 60,
+      "attack_frequency": 9,
+      "kill_threshold": 0.35
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 50,
+      "perception_count": 7,
+      "perception_cooldown": 7
+    }
+  }
+}

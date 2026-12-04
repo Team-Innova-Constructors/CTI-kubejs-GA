@@ -52,6 +52,17 @@
         "criticalrate": 0.4,
         "fluidefficiency": 4,
         "slash_color": 6
-      }
+      },
+      "solidarytinker:soulge_heart": {
+      "detection_range": 55,
+      "exert_times": 50,
+      "attack_frequency": 12,
+      "kill_threshold": 0.35
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 52,
+      "perception_count": 26,
+      "perception_cooldown": 13
+    }
     }
   }

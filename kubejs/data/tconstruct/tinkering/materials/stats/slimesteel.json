@@ -40,6 +40,17 @@
     "tconstruct:plating_shield": {
       "durability": 720,
       "toughness": 2.0
+    },
+     "solidarytinker:soulge_heart": {
+      "detection_range": 25,
+      "exert_times": 35,
+      "attack_frequency": 7,
+      "kill_threshold": 0.21
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 25,
+      "perception_count": 10,
+      "perception_cooldown": 9
     }
   }
 }

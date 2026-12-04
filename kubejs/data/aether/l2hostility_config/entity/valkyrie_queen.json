@@ -59,6 +59,11 @@
           "free": 2,
           "min": 3,
           "trait": "l2hostility:hard_skin"
+        },
+        {
+          "free": 1,
+          "min": 1,
+          "trait": "l2hostility:ejian"
         }
       ]
     }

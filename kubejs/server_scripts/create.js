@@ -24,11 +24,23 @@ ServerEvents.recipes(event => {
     event.recipes.create.mixing(Item.of('ae2:fluix_crystal', 32), ['12x minecraft:quartz', '12x ae2:charged_certus_quartz_crystal', Fluid.of('thermal:redstone').withAmount(1000)])
     //烈光合金部件
     event.recipes.create.deploying([Item.of('tconstruct:helmet_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:chestplate_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:leggings_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('tconstruct:boots_plating', '{Material:"cti:xenoglarium"}').withChance(0.2), Item.of('etshtinker:ionizer', '{Material:"cti:xenoglarium"}').withChance(0.05), Item.of('etshtinker:plasma_generator', '{Material:"cti:xenoglarium"}').withChance(0.05)], ['etshtinker:stellaralloy', 'cti:xenoglarium_ingot'])
+
+
     event.recipes.create.deploying([Item.of('solidarytinker:mining_core', '{Material:"tconstruct:ancient_hide"}')], ['mekanism:alloy_atomic', 'minecraft:netherite_scrap'])
     event.recipes.create.deploying([Item.of('tconstruct:helmet_plating', '{Material:"kubejs:sturdy_sheet"}')], ['tconstruct:helmet_plating_dummy', 'create:sturdy_sheet'])
     event.recipes.create.deploying([Item.of('tconstruct:chestplate_plating', '{Material:"kubejs:sturdy_sheet"}')], ['tconstruct:chestplate_plating_dummy', 'create:sturdy_sheet'])
     event.recipes.create.deploying([Item.of('tconstruct:leggings_plating', '{Material:"kubejs:sturdy_sheet"}')], ['tconstruct:leggings_plating_dummy', 'create:sturdy_sheet'])
     event.recipes.create.deploying([Item.of('tconstruct:boots_plating', '{Material:"kubejs:sturdy_sheet"}')], ['tconstruct:boots_plating_dummy', 'create:sturdy_sheet'])
+
+
+    event.recipes.create.deploying([Item.of('solidarytinker:perception_core', '{Material:"kubejs:tungsten_steel"}')], ['solidarytinker:perception_gem','kubejs:tungsten_steel_ingot'])
+    event.recipes.create.deploying([Item.of('solidarytinker:perception_core', '{Material:"kubejs:electrocrystal"}')], ['solidarytinker:perception_gem', 'kubejs:electrocrystal'])
+    event.recipes.create.deploying([Item.of('solidarytinker:perception_core', '{Material:"tinkers_ingenuity:sea_dream"}')], ['solidarytinker:perception_gem', 'tinkers_ingenuity:sea_dream_ingot'])
+    event.recipes.create.deploying([Item.of('solidarytinker:soulge_heart', '{Material:"kubejs:tungsten_steel"}')], ['biomancy:primordial_core', 'kubejs:tungsten_steel_ingot'])
+    event.recipes.create.deploying([Item.of('solidarytinker:soulge_heart', '{Material:"kubejs:electrocrystal"}')], ['biomancy:primordial_core', 'kubejs:electrocrystal'])
+    event.recipes.create.deploying([Item.of('solidarytinker:soulge_heart', '{Material:"tinkers_ingenuity:sea_dream"}')], ['biomancy:primordial_core', 'tinkers_ingenuity:sea_dream_ingot'])
+
+
     event.recipes.create.deploying('ae2:printed_silicon', ['ae2:silicon', 'kubejs:universal_press']).keepHeldItem()
     event.recipes.create.deploying('ae2:printed_silicon', ['ae2:silicon', 'ae2:silicon_press']).keepHeldItem()
     event.recipes.create.deploying('4x ae2:printed_calculation_processor', ['ae2:quartz_block', 'kubejs:universal_press']).keepHeldItem()

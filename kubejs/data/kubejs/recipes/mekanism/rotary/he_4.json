@@ -2,7 +2,7 @@
   "type": "mekanism:rotary",
   "fluidInput": {
     "amount": 1,
-    "gas": "kubejs:helium_4"
+    "fluid": "kubejs:helium_4"
   },
   "fluidOutput": {
     "amount": 1,

@@ -232,15 +232,15 @@ ServerEvents.recipes(event => {
     addOreMelting('#forge:ores/osmium', {
         fluid: "tconstruct:molten_osmium",
         amount: 270
-    }, {fluid: "tconstruct:molten_silver", amount: 90, rate: "gem"}, 1100, 125, "metal")
+    }, {fluid: "tconstruct:molten_silver", amount: 90, rate: "gem"}, 950, 125, "metal")
     addOreMelting('#forge:raw_materials/osmium', {
         fluid: "tconstruct:molten_osmium",
         amount: 90
-    }, {fluid: "tconstruct:molten_silver", amount: 30, rate: "gem"}, 1100, 125, "metal")
+    }, {fluid: "tconstruct:molten_silver", amount: 30, rate: "gem"}, 950, 125, "metal")
     addOreMelting('#forge:storage_blocks/raw_osmium', {
         fluid: "tconstruct:molten_osmium",
         amount: 810
-    }, {fluid: "tconstruct:molten_silver", amount: 270, rate: "gem"}, 1100, 300, "metal")
+    }, {fluid: "tconstruct:molten_silver", amount: 270, rate: "gem"}, 950, 300, "metal")
     //匠魂校准的
     addOreMelting('#forge:ores/titanium', {
         fluid: "tinkerscalibration:moltentitanium",
@@ -340,7 +340,7 @@ ServerEvents.recipes(event => {
     addOreMelting('create:crushed_raw_osmium', {
         fluid: "tconstruct:molten_osmium",
         amount: 180
-    }, {fluid: "tconstruct:molten_silver", amount: 90, rate: "gem"}, 1500, 100, "metal")
+    }, {fluid: "tconstruct:molten_silver", amount: 90, rate: "gem"}, 950, 100, "metal")
     addOreMelting('create:crushed_raw_silver', {
         fluid: "tconstruct:molten_silver",
         amount: 180

@@ -67,6 +67,7 @@ ServerEvents.recipes(event => {
 	let other = [
 		//l2
 		'l2hostility:curse_of_wrath',
+		'l2hostility:ring_of_healing',
 		'l2hostility:book_of_omniscience',
 		'l2hostility:greed_of_nidhoggur',
 		'l2complements:craft/totem_of_dream',

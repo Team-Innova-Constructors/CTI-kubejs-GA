@@ -1,0 +1,30 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AAAAA",
+    "ABBBA",
+    "CDEDC",
+    "ABBBA",
+    "AAAAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:tungsten_steel_ingot"
+    },
+    "B": {
+      "item": "solidarytinker:extremelycoldsteel_ingot"
+    },
+    "C": {
+      "item": "mekanism:advanced_control_circuit"
+    },
+    "D": {
+      "item": "thermal:rf_coil"
+    },
+    "E": {
+      "item": "cti_integration:base_unit"
+    }
+  },
+  "result": {
+    "item": "cti_integration:combustion_overclock_unit"
+  }
+}

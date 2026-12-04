@@ -3,10 +3,10 @@
   "pattern": [
     "ABACABA",
     "BDEFEDB",
-    "AEGGGEA",
-    "CEHIHEC",
-    "AEGGGEA",
-    "BDEJEDB",
+    "AEGHGEA",
+    "CGIJIGC",
+    "AEGHGEA",
+    "BDEKEDB",
     "ABACABA"
   ],
   "key": {
@@ -29,15 +29,18 @@
       "item": "cookingforblockheads:sink"
     },
     "G": {
-      "item": "immersivepetroleum:paraffin_wax"
+      "item": "cti:aluminium_glass"
     },
     "H": {
-      "item": "create:propeller"
+      "item": "immersivepetroleum:paraffin_wax"
     },
     "I": {
-      "item": "powah:battery_niotic"
+      "item": "create:propeller"
     },
     "J": {
+      "item": "powah:battery_niotic"
+    },
+    "K": {
       "item": "immersiveengineering:rs_engineering"
     }
   },

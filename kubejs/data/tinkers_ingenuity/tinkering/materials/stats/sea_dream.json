@@ -65,6 +65,17 @@
       "toughness": 1.5,
       "attack": 0.9,
       "arrow_damage": 0.5
+    },
+    "solidarytinker:soulge_heart": {
+      "detection_range": 70,
+      "exert_times": 60,
+      "attack_frequency": 7,
+      "kill_threshold": 0.40
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 70,
+      "perception_count": 22,
+      "perception_cooldown": 15
     }
   }
 }

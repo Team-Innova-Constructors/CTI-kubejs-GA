@@ -4,7 +4,7 @@
     "tconstruct:handle": {
       "durability": 4,
       "mining_speed": 0.2,
-      "melee_speed": 4,
+      "melee_speed": 1.95,
       "melee_damage": 0.25
     },
     "tconstruct:head": {
@@ -31,6 +31,17 @@
     "tinkers_ingenuity:laser_medium": {
       "laser_range": 27,
       "cooldown": 0.7
+    },
+     "solidarytinker:soulge_heart": {
+      "detection_range": 60,
+      "exert_times": 40,
+      "attack_frequency": 7,
+      "kill_threshold": 0.45
+    },
+    "solidarytinker:perception_core": {
+      "max_level": 75,
+      "perception_count": 30,
+      "perception_cooldown": 5
     }
   }
 }
