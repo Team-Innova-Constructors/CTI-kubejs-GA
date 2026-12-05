@@ -121,7 +121,7 @@ ServerEvents.recipes(event=>{
         [
             Fluid.of("tconstruct:molten_glass",100),
             Fluid.of("kubejs:molten_certus_quartz",50),
-            Fluid.of("tconstruct:molten_iron",30),
+            Fluid.of("kubejs:hot_metal_lava",20),
             Fluid.of("kubejs:molten_charged_certus_quartz",20),
         ],
         6,10240
