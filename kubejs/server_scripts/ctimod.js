@@ -121,9 +121,52 @@ ServerEvents.recipes(event=>{
         [
             Fluid.of("tconstruct:molten_glass",100),
             Fluid.of("kubejs:molten_certus_quartz",50),
+            Fluid.of("tconstruct:molten_iron",30),
             Fluid.of("kubejs:molten_charged_certus_quartz",20),
         ],
         6,10240
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("kubejs:ambrosium_fluid",200),
+        [
+            Fluid.of("manaliquidizer:mana_fluid",2500),
+            Fluid.of("tconstruct:molten_uranium",720),
+            Fluid.of("tconstruct:molten_nickel",180),
+            Fluid.of("tconstruct:molten_diamond",100),
+            Fluid.of("tconstruct:molten_aluminum",90)
+        ],
+        12,256000
+    )
+    event.recipes.cti.electrolyser_anode(
+        Fluid.of("undergarden:virulent_mix_source",200),
+        [
+            Fluid.of("kubejs:trans_crude_oil",400),
+            Fluid.of(Fluid.WATER_ID,100),
+            Fluid.of("thermal:heavy_oil",100),
+        ],
+        9,25600
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("kubejs:molten_meteorium_ore",200),
+        [
+            Fluid.of("tconstruct:molten_copper",450),
+            Fluid.of("tconstruct:molten_gold",360),
+            Fluid.of("mekanism:uranium_oxide",250),
+            Fluid.of("kubejs:molten_silicon",100),
+            Fluid.of("kubejs:molten_meteorium_shard",90),
+        ],
+        5,39500
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("kubejs:molten_raw_salt",100),
+        [
+            Fluid.of(getMoltenSalt(saltProperties.NaCl.id),100),
+            Fluid.of("tconstruct:molten_copper",5),
+            Fluid.of("tconstruct:molten_gold",5),
+            Fluid.of("tconstruct:molten_zinc",5),
+            Fluid.of("tconstruct:molten_lead",5)
+        ],
+        7,90700
     )
 
 })

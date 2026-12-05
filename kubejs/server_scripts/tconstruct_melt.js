@@ -451,4 +451,9 @@ ServerEvents.recipes(event => {
         amount: 1000
     }, {fluid: "tconstruct:blazing_blood", amount: 1000, rate: "gem"}, 1000, 200, "gem")
 
+    addOreMelting("aether:ambrosium_shard",{fluid:"kubejs:ambrosium_fluid",amount:100},
+        {fluid:"kubejs:molten_charged_certus_quartz",amount:50,rate: "gem"},1950,200,"gem")
+    addOreMelting("aether:ambrosium_block",{fluid:"kubejs:ambrosium_fluid",amount:900},
+        {fluid:"kubejs:molten_charged_certus_quartz",amount:450,rate: "gem"},1950,200,"gem")
+
 })

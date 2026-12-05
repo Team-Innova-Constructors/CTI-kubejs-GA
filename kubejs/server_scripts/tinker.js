@@ -1991,7 +1991,48 @@ ServerEvents.recipes(event => {
     addMelting("ae2:sky_dust","kubejs:molten_sky_stone",1000,900,100)
     addMelting("ae2:sky_stone_block","kubejs:molten_sky_stone",1000,900,100)
     addCastingTable("kubejs:molten_sky_stone",1000,null,"ae2:sky_dust",false,20)
-    addCastingBlock("kubejs:molten_sky_stone",1000,"ae2:sky_stone_block",40)
+    addCastingBlock("kubejs:molten_sky_stone",1000,40,"ae2:sky_stone_block")
     addCastingBlock("kubejs:molten_silicon",900,100,"kubejs:silicon_block")
     addCastingBlock("kubejs:molten_certus_quartz",900,100,"kubejs:dense_certus_block")
+    addCastingTable("kubejs:molten_meteorium_shard",90,null,"kubejs:meteorium_scrap",false,20)
+    addMelting("kubejs:cobbled_meteorite","kubejs:molten_meteorium_ore",1000,1000,100)
+
+    event.custom({
+        "type": "tconstruct:modifier",
+        "allow_crystal": false,
+        "inputs": [
+            {
+                "item":"mekanism:dust_lithium",
+                "amount_needed": 4
+            },
+            {
+                "item":"kubejs:lithium_cobalt_oxides",
+                "amount_needed": 8
+            },
+            {
+                "item":"kubejs:oxidized_valkyrie_ingot"
+            },
+            {
+                "item":"kubejs:reduced_valkyrie_ingot"
+            },
+        ],
+        "level": 1,
+        "result": "etshtinker:fluxloaded",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/durability"
+        }
+    })
+    event.custom({
+        "type": "tconstruct:modifier_salvage",
+        "modifier": "etshtinker:fluxloaded",
+        "slots": {
+            "abilities": 1
+        },
+        "tools": {
+            "tag": "tconstruct:modifiable/durability"
+        }
+    })
 })

@@ -8,34 +8,34 @@
       "base_ingredient": {
         "item": "kubejs:meteorium_scrap"
       },
-      "count": 6
+      "count": 1
     },
     "secondaries": [
       {
         "chance": 0.75,
         "output": {
-            "count": 7,
+            "count": 1,
           "item": "minecraft:raw_iron"
         }
       },
       {
         "chance": 0.78,
         "output": {
-            "count": 6,
+            "count": 1,
           "item": "minecraft:raw_gold"
         }
       },
       {
         "chance": 0.62,
         "output": {
-            "count": 6,
+            "count": 2,
           "item": "ae2:certus_quartz_crystal"
         }
       },
       {
         "chance": 0.72,
         "output": {
-            "count": 7,
+            "count": 2,
           "item": "ae2:silicon"
         }
       },

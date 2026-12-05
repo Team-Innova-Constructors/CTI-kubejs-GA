@@ -508,5 +508,6 @@ ServerEvents.tags('fluid', event => {
         event.add('cti:centrifuge_blacklist', `${i}`)
     }
     event.add('forge:ores/diamond', 'kubejs:stellar_stone_diamond_ore')
+    event.add("forge:crude_oil","kubejs:trans_crude_oil")
 
 })

@@ -180,6 +180,10 @@ StartupEvents.registry("fluid",event=>{
     createFluidWithName(["molten_charged_certus_quartz",0xc8e8ff,1273,"熔融充能赛特斯石英"])
     createFluidWithName(["molten_silicon",0x645c5f,1273,"熔融硅"])
     createFluidWithName(["molten_raw_salt",0xFAF5D8,1273,"熔融粗盐"])
+    createThinFluidWithName(["ambrosium_fluid",0xFFFF90,1273,"神能液"])
+    createThinFluidWithName(["trans_crude_oil",0x1D1224,293,"改性原油"])
+    createFluidWithName(["molten_meteorium_shard",0xFFA1C8,1273,"熔融陨铁碎金属"])
+    createFluidWithName(["molten_meteorium_ore",0xEBA49B,1273,"熔融陨铁矿"])
 
     for(let entry of salts){
         createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])

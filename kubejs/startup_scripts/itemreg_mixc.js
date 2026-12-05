@@ -106,6 +106,7 @@ StartupEvents.registry("item",event=>{
     event.create("lead_dioxide_electrode","basic").displayName("二氧化铅电极")
     event.create("oxidized_valkyrie_ingot","basic").displayName("正电态女武神合金")
     event.create("reduced_valkyrie_ingot","basic").displayName("负电态女武神合金")
+    event.create("cobbled_meteorite","basic").displayName("陨铁矿碎块")
 
     for(let entry of salts){
         event.create(entry.id).color(0,entry.color).displayName(entry.name).texture('mekanism:item/dust_fluorite')
