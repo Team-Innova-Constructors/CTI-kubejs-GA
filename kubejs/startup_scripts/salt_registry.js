@@ -29,4 +29,10 @@ let salts = [
         color:0x3E84FF,
         soluble:false
     },
+    {
+        id:"sodium_chloride",
+        name:"氯化钠",
+        color:0xEAE5B8,
+        soluble:true
+    }
 ]

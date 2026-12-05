@@ -1,11 +1,12 @@
 ServerEvents.recipes(event=>{
+    let noWearProduct = Item.of("kubejs:no_wear_product").withChance(0)
     event.recipes.cti.electrolyser_anode(
         Fluid.of('minecraft:water',100),
         [
             Fluid.of("mekanism:oxygen",100),
             Fluid.of("mekanism:heavy_water",1)
         ],
-        1,1000
+        1,2000
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of('minecraft:water',100),
@@ -13,40 +14,58 @@ ServerEvents.recipes(event=>{
             Fluid.of("mekanism:hydrogen",200),
             Fluid.of("mekanism:heavy_water",1)
         ],
-        1,1000
+        1,2000
     )
     event.recipes.cti.electrolyser_anode(
         Fluid.of("mekanism:heavy_water",2),
         [
             Fluid.of("mekanism:oxygen",10),
         ],
-        4,2000
+        4,4000
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of("mekanism:heavy_water",2),
         [
             Fluid.of("mekanismgenerators:deuterium",20),
         ],
-        4,2000
+        4,4000
     )
 
     event.recipes.cti.electrolyser_electrode_wear(
         "immersiveengineering:ingot_hop_graphite",
-        96,128,
+        96,96,
         Item.of("immersiveengineering:dust_hop_graphite").withChance(0.65),
         'immersiveengineering:dust_hop_graphite'
     )
     event.recipes.cti.electrolyser_electrode_wear(
         '#forge:wires/iron',
         4,32,
-        Item.of("thermal:slag").withChance(0.75),
+        noWearProduct,
         Item.of("thermal:iron_dust").withChance(0.5)
     )
     event.recipes.cti.electrolyser_electrode_wear(
+        '#forge:wires/steel',
+        4,64,
+        noWearProduct,
+        Item.of("thermal:steel_dust").withChance(0.5)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
         '#forge:wires/copper',
-        6,16,
-        Item.of("thermal:slag").withChance(0.75),
+        8,16,
+        noWearProduct,
         Item.of("thermal:copper_dust").withChance(0.5)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        '#forge:wires/gold',
+        24,32,
+        Item.of("thermal:gold_dust").withChance(0.4),
+        Item.of("thermal:gold_dust").withChance(0.4)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        '#forge:wires/electrum',
+        24,24,
+        Item.of("thermal:gold_dust").withChance(0.25),
+        Item.of("thermal:silver_dust").withChance(0.25)
     )
     event.recipes.cti.electrolyser_electrode_wear(
         "mekanism:alloy_infused",
@@ -54,12 +73,57 @@ ServerEvents.recipes(event=>{
         Item.of("minecraft:redstone").withChance(1),
         Item.of("minecraft:iron_ingot").withChance(1)
     )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "#forge:wires/lead",
+        12,8,
+        Item.of("kubejs:lead_dioxide_electrode"),
+        Item.of("thermal:lead_dust").withChance(0.5)
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "kubejs:lead_dioxide_electrode",
+        208,4,
+        noWearProduct,
+        Item.of("immersiveengineering:wire_lead")
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "kubejs:valkyrie_ingot",
+        32,32,
+        "kubejs:oxidized_valkyrie_ingot",
+        "kubejs:reduced_valkyrie_ingot"
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "kubejs:oxidized_valkyrie_ingot",
+        16,64,
+        noWearProduct,
+        "kubejs:reduced_valkyrie_ingot"
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "kubejs:reduced_valkyrie_ingot",
+        64,16,
+        "kubejs:oxidized_valkyrie_ingot",
+        noWearProduct
+    )
 
     event.recipes.cti.electrolyser_electroplating(
         Fluid.of("tconstruct:molten_diamond",100),
         "anode",
         "mekanism:alloy_infused",
         "mekanism:alloy_reinforced"
+    )
+
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("tconstruct:molten_glass",50),
+        Fluid.of("kubejs:molten_silicon",10),
+        3,6500
+    )
+    event.recipes.cti.electrolyser_anode(
+        Fluid.of("kubejs:molten_sky_stone",200),
+        [
+            Fluid.of("tconstruct:molten_glass",100),
+            Fluid.of("kubejs:molten_certus_quartz",50),
+            Fluid.of("kubejs:molten_charged_certus_quartz",20),
+        ],
+        6,10240
     )
 
 })

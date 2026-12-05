@@ -1303,4 +1303,20 @@ event.custom({
   })
 
   chemicalInfuse("cti:gaseous_uranium",1,"mekanism:oxygen",1,"mekanism:uranium_oxide",2)
+
+  event.remove({id:"mekanism:oxidizing/brine"})
+  event.remove({id:"mekanism:crystallizing/salt"})
+  event.recipes.create.mixing(
+    Item.of("mekanism:salt",10),
+    [
+      Fluid.of("mekanism:brine",1000)
+    ]
+  ).heated()
+  event.recipes.create.mixing(
+    Fluid.of("mekanism:brine",1000),
+    [
+      Fluid.of("minecraft:water",1000),
+      Item.of("mekanism:salt",10)
+    ]
+  )
 })

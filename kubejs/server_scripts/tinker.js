@@ -40,7 +40,7 @@ ServerEvents.recipes(event => {
                     "amount": amount,
                     "fluid": fluid
                 },
-                "result": result
+                "result": {item:result}
             }
         )
     }
@@ -1983,4 +1983,15 @@ ServerEvents.recipes(event => {
         }
     })
 
+    addMelting("mekanism:salt","kubejs:molten_raw_salt",100,880,100)
+    addCastingTable("kubejs:molten_raw_salt",100,null,"mekanism:salt",false,20)
+    addCastingTable("kubejs:molten_silicon",100,"tconstruct:gem_cast","ae2:silicon",false,20)
+    addCastingTable("kubejs:molten_certus_quartz",100,"tconstruct:gem_cast","ae2:certus_quartz_crystal",false,20)
+    addCastingTable("kubejs:molten_charged_certus_quartz",100,"tconstruct:gem_cast","ae2:charged_certus_quartz_crystal",false,20)
+    addMelting("ae2:sky_dust","kubejs:molten_sky_stone",1000,900,100)
+    addMelting("ae2:sky_stone_block","kubejs:molten_sky_stone",1000,900,100)
+    addCastingTable("kubejs:molten_sky_stone",1000,null,"ae2:sky_dust",false,20)
+    addCastingBlock("kubejs:molten_sky_stone",1000,"ae2:sky_stone_block",40)
+    addCastingBlock("kubejs:molten_silicon",900,100,"kubejs:silicon_block")
+    addCastingBlock("kubejs:molten_certus_quartz",900,100,"kubejs:dense_certus_block")
 })

@@ -49,20 +49,20 @@ ServerEvents.recipes(event => {
 
 
     Object.entries(saltProperties).forEach(([entry,property]) => {
-        event.recipes.create.mixing(
-            Fluid.of(getAqueousSalt(property.id),1000),
-            [
-                Fluid.of("minecraft:water",1000),
-                Item.of(getSolidSalt(property.id),10)
-            ]
-        )
         if (property.soluble){
             event.recipes.create.mixing(
-            Item.of(getSolidSalt(property.id),10),
-            [
-                Fluid.of(getAqueousSalt(property.id),1000)
-            ]
-        ).heated()
+                Item.of(getSolidSalt(property.id),10),
+                [
+                    Fluid.of(getAqueousSalt(property.id),1000)
+                ]
+            ).heated()
+            event.recipes.create.mixing(
+                Fluid.of(getAqueousSalt(property.id),1000),
+                [
+                    Fluid.of("minecraft:water",1000),
+                    Item.of(getSolidSalt(property.id),10)
+                ]
+            )
         }
         addMelting(getSolidSalt(property.id),getMoltenSalt(property.id),100,property.melting_point,40)
         addCastingTable(getMoltenSalt(property.id),100,null,getSolidSalt(property.id),false,10)
@@ -73,28 +73,28 @@ ServerEvents.recipes(event => {
         [
             Fluid.of("mekanism:chlorine",10),
         ],
-        8,2500
+        8,17500
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of(getMoltenSalt(saltProperties.LiCl.id),5),
         [
             Fluid.of("mekanism:lithium",10),
         ],
-        8,2500
+        8,17500
     )
     event.recipes.cti.electrolyser_anode(
         Fluid.of(getMoltenSalt(saltProperties.Li2O.id),5),
         [
             Fluid.of("mekanism:oxygen",5),
         ],
-        8,2500
+        8,17500
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of(getMoltenSalt(saltProperties.Li2O.id),5),
         [
             Fluid.of("mekanism:lithium",10),
         ],
-        8,2500
+        8,17500
     )
 
     addAlloy(

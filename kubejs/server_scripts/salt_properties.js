@@ -23,6 +23,11 @@ const saltProperties = {
         id:"lithium_cobalt_oxides",
         melting_point:1300,
         soluble:false
+    },
+    NaCl: {
+        id:"sodium_chloride",
+        melting_point:880,
+        soluble:true
     }
 }
 

@@ -314,8 +314,8 @@ ServerEvents.recipes(event => {
 
     event.recipes.create.sequenced_assembly([
         Item.of("mekanism:alloy_infused")
-    ], Item.of("minecraft:iron_ingot"), [
-        event.recipes.create.filling('minecraft:iron_ingot', ['minecraft:iron_ingot', Fluid.of("thermal:redstone").withAmount(50)]),
-        event.recipes.create.pressing('minecraft:iron_ingot', 'minecraft:iron_ingot')
-    ]).transitionalItem('minecraft:iron_ingot').loops(2)
+    ], Item.of("thermal:iron_plate"), [
+        event.recipes.create.filling("thermal:iron_plate", ["thermal:iron_plate", Fluid.of("thermal:redstone").withAmount(50)]),
+        event.recipes.create.pressing("thermal:iron_plate", "thermal:iron_plate")
+    ]).transitionalItem("thermal:iron_plate").loops(2)
 })

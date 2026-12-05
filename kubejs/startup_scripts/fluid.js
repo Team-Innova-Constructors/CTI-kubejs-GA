@@ -175,7 +175,11 @@ StartupEvents.registry("fluid",event=>{
     createThinFluid(["dme",0x78b3ff,30])
     createThinFluid(["hcho",0xd8ffbe,30])
     createThinFluid(["molten_absorption_boost",0xffff00,20])
-    createFluidWithName(["molten_sodium_chloride",0xEAE5B8,1273,"熔融氯化钠"])
+    createFluidWithName(["molten_sky_stone",0x616e73,1273,"熔融陨石"])
+    createFluidWithName(["molten_certus_quartz",0xb8d8fc,1273,"熔融赛特斯石英"])
+    createFluidWithName(["molten_charged_certus_quartz",0xc8e8ff,1273,"熔融充能赛特斯石英"])
+    createFluidWithName(["molten_silicon",0x645c5f,1273,"熔融硅"])
+    createFluidWithName(["molten_raw_salt",0xFAF5D8,1273,"熔融粗盐"])
 
     for(let entry of salts){
         createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])
