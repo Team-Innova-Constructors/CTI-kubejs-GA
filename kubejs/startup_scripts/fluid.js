@@ -184,6 +184,7 @@ StartupEvents.registry("fluid",event=>{
     createThinFluidWithName(["trans_crude_oil",0x1D1224,293,"改性原油"])
     createFluidWithName(["molten_meteorium_shard",0xFFA1C8,1273,"熔融陨铁碎金属"])
     createFluidWithName(["molten_meteorium_ore",0xEBA49B,1273,"熔融陨铁矿"])
+    createFluidWithName(["molten_enriched_slag",0xa80901,1273,"熔融富集矿物混合物"])
 
     for(let entry of salts){
         createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])

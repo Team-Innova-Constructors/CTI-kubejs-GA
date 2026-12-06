@@ -2035,4 +2035,6 @@ ServerEvents.recipes(event => {
             "tag": "tconstruct:modifiable/durability"
         }
     })
+
+    addCastingTable("kubejs:molten_enriched_slag",100,null,"kubejs:enriched_slag",false,40)
 })

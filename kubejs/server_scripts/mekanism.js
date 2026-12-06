@@ -1,7 +1,4 @@
 ServerEvents.recipes(event => {
-  // 蒸馏塔
-  event.replaceInput({id:'mekanism:thermal_evaporation_valve'}, 'mekanism:advanced_control_circuit','mekaevolution:absolute_control_circuit')
-  event.replaceInput({id:'mekanism:thermal_evaporation_controller'}, 'mekanism:advanced_control_circuit','mekaevolution:absolute_control_circuit')
   //裂变
   event.replaceInput({id:'mekanismgenerators:fission_reactor/port'}, 'mekanism:elite_control_circuit','mekaevolution:cosmic_control_circuit')
   event.replaceInput({id:'mekanismgenerators:fission_reactor/control_rod_assembly'}, 'mekanism:elite_control_circuit','mekaevolution:cosmic_control_circuit')
@@ -47,10 +44,6 @@ ServerEvents.recipes(event => {
   }
   )
   //多方快结构方块
-  event.replaceInput({id:'mekanism:thermal_evaporation/block'}, '#forge:ingots/steel','kubejs:violium_alloy')
-  event.replaceInput({id:'mekanism:boiler_casing'}, '#forge:ingots/steel','kubejs:violium_alloy')
-  event.replaceInput({id:'mekanismgenerators:turbine/casing'}, '#forge:ingots/steel','kubejs:violium_alloy')
-  event.replaceInput({id:'mekanism:structural_glass'}, '#forge:ingots/steel','kubejs:violium_alloy')
   event.replaceInput({id:'mekanism:module_inhalation_purification_unit'}, 'mekanism:pellet_polonium','kubejs:violium_alloy')
 
   //阳清合金相关

@@ -9,4 +9,6 @@ ItemEvents.tooltip(event => {
     event.add("tinkerscalibration:iceland_spar_crystal","发现于霜原星深层地下")
     event.add("tinkers_thinking:chlorophyll_ore","常见于丛林浅层地下")
     event.add("tinkers_ingenuity:shine_gold_ingot",Text.yellow("在地牢浮现之时的铸造厂结构被发现"))
+    event.add("kubejs:reduced_valkyrie_block",Text.yellow("用斧头右键来移除上面的电荷"))
+    event.add("kubejs:oxidized_valkyrie_block",Text.yellow("用斧头右键来移除上面的电荷"))
 })

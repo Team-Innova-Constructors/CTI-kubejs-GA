@@ -110,7 +110,7 @@ ServerEvents.recipes(event => {
         ],1400,null,getMoltenSalt(saltProperties.LiCoO2.id),200
     )
 
-    event.recipes.immersiveengineering.blast_furnace(getSolidSalt(saltProperties.Co2O3.id),"tconstruct:cobalt_ingot").time(600)
+    event.recipes.immersiveengineering.blast_furnace(getSolidSalt(saltProperties.Co2O3.id),"tconstruct:cobalt_ingot").time(1200)
     event.recipes.immersiveengineering.blast_furnace(getSolidSalt(saltProperties.Co2O3.id),getSolidSalt(saltProperties.CoO.id)).time(10)
     event.recipes.immersiveengineering.blast_furnace(getSolidSalt(saltProperties.Li2O.id),"mekanism:dust_lithium").time(5)
 })

@@ -21,14 +21,14 @@ ServerEvents.recipes(event=>{
         [
             Fluid.of("mekanism:oxygen",10),
         ],
-        4,4000
+        4,20000
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of("mekanism:heavy_water",2),
         [
             Fluid.of("mekanismgenerators:deuterium",20),
         ],
-        4,4000
+        4,20000
     )
 
     event.recipes.cti.electrolyser_electrode_wear(
@@ -93,15 +93,21 @@ ServerEvents.recipes(event=>{
     )
     event.recipes.cti.electrolyser_electrode_wear(
         "kubejs:oxidized_valkyrie_ingot",
-        16,64,
+        16,128,
         noWearProduct,
         "kubejs:reduced_valkyrie_ingot"
     )
     event.recipes.cti.electrolyser_electrode_wear(
         "kubejs:reduced_valkyrie_ingot",
-        64,16,
+        32,16,
         "kubejs:oxidized_valkyrie_ingot",
         noWearProduct
+    )
+    event.recipes.cti.electrolyser_electrode_wear(
+        "kubejs:valkyrie_block",
+        256,256,
+        "kubejs:oxidized_valkyrie_block",
+        "kubejs:reduced_valkyrie_block"
     )
 
     event.recipes.cti.electrolyser_electroplating(
@@ -114,7 +120,7 @@ ServerEvents.recipes(event=>{
     event.recipes.cti.electrolyser_cathode(
         Fluid.of("tconstruct:molten_glass",50),
         Fluid.of("kubejs:molten_silicon",10),
-        3,6500
+        3,16500
     )
     event.recipes.cti.electrolyser_anode(
         Fluid.of("kubejs:molten_sky_stone",200),
@@ -124,7 +130,7 @@ ServerEvents.recipes(event=>{
             Fluid.of("kubejs:hot_metal_lava",20),
             Fluid.of("kubejs:molten_charged_certus_quartz",20),
         ],
-        6,10240
+        6,22500
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of("kubejs:ambrosium_fluid",200),
@@ -135,12 +141,12 @@ ServerEvents.recipes(event=>{
             Fluid.of("tconstruct:molten_diamond",100),
             Fluid.of("tconstruct:molten_aluminum",90)
         ],
-        12,256000
+        12,596000
     )
     event.recipes.cti.electrolyser_anode(
         Fluid.of("undergarden:virulent_mix_source",200),
         [
-            Fluid.of("kubejs:trans_crude_oil",400),
+            Fluid.of("kubejs:trans_crude_oil",800),
             Fluid.of(Fluid.WATER_ID,100),
             Fluid.of("thermal:heavy_oil",100),
         ],
@@ -155,7 +161,7 @@ ServerEvents.recipes(event=>{
             Fluid.of("kubejs:molten_silicon",100),
             Fluid.of("kubejs:molten_meteorium_shard",90),
         ],
-        5,39500
+        5,139500
     )
     event.recipes.cti.electrolyser_cathode(
         Fluid.of("kubejs:molten_raw_salt",100),
@@ -167,6 +173,21 @@ ServerEvents.recipes(event=>{
             Fluid.of("tconstruct:molten_lead",5)
         ],
         7,90700
+    )
+    event.recipes.cti.electrolyser_anode(
+        Fluid.of(Fluid.LAVA_ID,400),
+        [
+            Fluid.of("kubejs:volatile_lava",100)
+        ],
+        8,102400
+    )
+    event.recipes.cti.electrolyser_cathode(
+        Fluid.of("kubejs:volatile_lava",100),
+        [
+            Fluid.of("kubejs:dense_lava",50),
+            Fluid.of("kubejs:molten_enriched_slag",20),
+        ],
+        6,204800
     )
 
 })

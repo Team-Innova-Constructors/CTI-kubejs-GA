@@ -1038,4 +1038,18 @@ ServerEvents.recipes(event => {
         B: 'immersiveengineering:connector_mv',
         C: "cti:silicated_bricks"
     })
+    event.shapeless('9x kubejs:valkyrie_ingot', 'kubejs:valkyrie_block')
+    event.shapeless('kubejs:valkyrie_block', '9x kubejs:valkyrie_ingot')
+})
+let $ToolActions = Java.loadClass("net.minecraftforge.common.ToolActions")
+BlockEvents.rightClicked(event=>{
+    if(event.block.id=="kubejs:reduced_valkyrie_block"||event.block.id=="kubejs:oxidized_valkyrie_block"){
+        let item = event.getItem()
+        if (item&&item.canPerformAction($ToolActions.AXE_SCRAPE)){
+            event.level.playSound(null, event.getBlock().pos, "minecraft:item.axe.scrape",'players' , 1.0, 1.0)
+            event.level.levelEvent(null, 3004, event.getBlock().pos, 0)
+            event.getLevel().setBlockAndUpdate(event.block.pos,Block.getBlock('kubejs:valkyrie_block').defaultBlockState())
+            item.hurtAndBreak(1,event.entity,player=>player.broadcastBreakEvent(event.getHand()))
+        }
+    }
 })
