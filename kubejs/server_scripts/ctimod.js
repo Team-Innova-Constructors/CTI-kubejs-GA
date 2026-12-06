@@ -190,4 +190,17 @@ ServerEvents.recipes(event=>{
         6,204800
     )
 
+    event.recipes.cti.caster_coolant(
+        Fluid.of("tconstruct:powdered_snow",25),600,1.25
+    )
+    event.recipes.cti.caster_coolant(
+        Fluid.of(Fluid.WATER_ID,100),100,0.8
+    )
+    event.recipes.cti.caster_coolant(
+        Fluid.of("kubejs:fluid_cryotheum",20),2000,3
+    )
+    event.recipes.cti.caster_coolant(
+        Fluid.of("ad_astra:cryo_fuel",100),100,2
+    )
+
 })

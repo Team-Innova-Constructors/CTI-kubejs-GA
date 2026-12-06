@@ -1040,6 +1040,27 @@ ServerEvents.recipes(event => {
     })
     event.shapeless('9x kubejs:valkyrie_ingot', 'kubejs:valkyrie_block')
     event.shapeless('kubejs:valkyrie_block', '9x kubejs:valkyrie_ingot')
+    
+    event.shaped(Item.of("cti:batched_caster_controller", 1), [
+        ' A ',
+        'BCB',
+        ' A '
+    ], {
+        A: "cti:hepatizon_casting_table",
+        B: "cti:hepatizon_casting_basin",
+        C: "cti:silicated_bricks"
+    })
+    event.shapeless("cti:silicated_item_output",["cti:silicated_bricks","ae2:interface"])
+    event.shaped("4x cti:hepatizon_cooling_unit",[
+        'A A',
+        '   ',
+        'A A'
+    ],{A: "tconstruct:hepatizon_ingot"})
+    event.shaped("4x cti:zirconium_cooling_unit",[
+        'A A',
+        '   ',
+        'A A'
+    ],{A: "kubejs:zirconium_alloy"})
 })
 let $ToolActions = Java.loadClass("net.minecraftforge.common.ToolActions")
 BlockEvents.rightClicked(event=>{
