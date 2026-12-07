@@ -50,3 +50,6 @@ function getCrushedRawMetal(id){
 function getMoltenMetal(id){
     return "tconstruct:molten_"+id
 }
+function getDenseMetalPlate(id){
+    return "kubejs:"+id+"_dense_plate"
+}

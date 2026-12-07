@@ -114,5 +114,7 @@ StartupEvents.registry("item",event=>{
 
     for(let entry of metal_list){
         event.create("refined_raw_"+entry.id).color(0,entry.color).displayName("精炼"+entry.name+"矿").texture("mekanism:item/clump_lead")
+        event.create(entry.id+"_dense_plate").color(0,entry.color).displayName("高度致密"+entry.name+"板材").texture("kubejs:item/dense_plate")
     }
+    event.create("dense_plate_cast","basic").displayName("致密板材铸膜")
 })

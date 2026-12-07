@@ -46,21 +46,21 @@ ServerEvents.recipes(event => {
     }
 
     function addCastingTable(fluid_name, fluid_amount, cast, result, consumeCast, time) {
-    let recipe = {
-        "type": "tconstruct:casting_table",
-        "fluid": {
-            "name": fluid_name,
-            "amount": fluid_amount
-        },
-        "result": result,
-        "cooling_time": time
-    };
-    if (cast !== null) {
-        recipe["cast"] = cast.startsWith('#') ? {"tag": cast.substring(1)} : {"item": cast};
-        recipe["cast_consumed"] = consumeCast;
+        let recipe = {
+            "type": "tconstruct:casting_table",
+            "fluid": {
+                "name": fluid_name,
+                "amount": fluid_amount
+            },
+            "result": result,
+            "cooling_time": time
+        };
+        if (cast !== null) {
+            recipe["cast"] = cast.startsWith('#') ? {"tag": cast.substring(1)} : {"item": cast};
+            recipe["cast_consumed"] = consumeCast;
+        }
+        event.custom(recipe);
     }
-    event.custom(recipe);
-}
 
     function addOverslime(item, amount) {
         event.custom(
