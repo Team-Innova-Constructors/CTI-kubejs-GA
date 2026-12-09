@@ -133,6 +133,7 @@ ServerEvents.recipes(event => {
   event.recipes.thermal.chiller('mekanism:ingot_uranium',[Fluid.of("tconstruct:molten_uranium",90),'thermal:chiller_ingot_cast']).energy(1000)
   event.recipes.thermal.chiller('create:zinc_ingot',[Fluid.of("tconstruct:molten_zinc",90),'thermal:chiller_ingot_cast']).energy(1000)
   event.recipes.thermal.chiller("mekanism:dust_lithium",[Fluid.of("mekanism:lithium",100)]).energy(1000)
+  event.recipes.thermal.chiller("powah:dry_ice",[Fluid.of("kubejs:co2",250)]).energy(1000)
 
   //离心机
   event.recipes.thermal.centrifuge(['immersiveengineering:dust_sulfur','2x thermal:niter_dust', 'mekanism:dust_charcoal'], '4x minecraft:gunpowder').energy(10000)

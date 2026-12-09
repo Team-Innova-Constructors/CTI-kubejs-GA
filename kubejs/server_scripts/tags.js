@@ -67,6 +67,7 @@ ServerEvents.tags('item', event => {
     event.add('createoreexcavation:second_createore_drill', 'createoreexcavation:netherite_drill')
     //通用模板
     event.add('thermal:crafting/dies', 'kubejs:universal_press')
+    event.add('thermal:crafting/dies', 'tconstruct:rod_cast')
     //饰品标签
     event.remove('curios:charm', 'l2hostility:curse_of_greed')
     event.remove('curios:pandora_charm', 'l2hostility:charm_of_looting_1')
