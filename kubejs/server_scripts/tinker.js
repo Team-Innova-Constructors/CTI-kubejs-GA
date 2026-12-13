@@ -141,8 +141,9 @@ ServerEvents.recipes(event => {
     addCastingTable("kubejs:molten_absorption_boost", 250, null, 'biomancy:absorption_boost', true, 80);
 
 
-    addCastingBlock("thermal:redstone", 900, 200, 'minecraft:redstone_block')
-    addCastingBlock("thermal:glowstone", 400, 200, 'minecraft:glowstone')
+    addCastingBlock("thermal:redstone", 900, 100, 'minecraft:redstone_block')
+    addCastingBlock("thermal:glowstone", 400, 100, 'minecraft:glowstone')
+    addCastingBlock("thermal:ender", 2250, 100, 'cyclic:eye_teleport')
 
     addCastingTable("thermal:redstone", 100, "#tconstruct:casts/single_use/gem", "minecraft:redstone", true, 80);
     addCastingTable("thermal:glowstone", 100, "#tconstruct:casts/single_use/gem", "minecraft:glowstone_dust", true, 80);
@@ -178,10 +179,11 @@ ServerEvents.recipes(event => {
     addMelting("aether:phoenix_leggings", "kubejs:molten_phoenix", 630, 3475, 175)
     addMelting("aether:phoenix_gloves", "kubejs:molten_phoenix", 180, 3475, 100)
 
-    addMelting('minecraft:redstone_block', "thermal:redstone", 900, 1500, 100)
-    addMelting('minecraft:redstone', "thermal:redstone", 100, 1500, 50)
-    addMelting('minecraft:glowstone', "thermal:glowstone", 400, 1500, 100)
-    addMelting('minecraft:glowstone_dust', "thermal:glowstone", 100, 1500, 50)
+    addMelting('minecraft:redstone_block', "thermal:redstone", 900, 1000, 100)
+    addMelting('minecraft:redstone', "thermal:redstone", 100, 1000, 50)
+    addMelting('minecraft:glowstone', "thermal:glowstone", 400, 1000, 100)
+    addMelting('minecraft:glowstone_dust', "thermal:glowstone", 100, 1000, 50)
+    addMelting('cyclic:eye_teleport',"thermal:ender", 2250, 1000, 100)
 
     addMelting("aether:neptune_boots", "tcintegrations:neptunium", 3240, 2100, 100)
     addMelting("aether:neptune_helmet", "tcintegrations:neptunium", 4050, 2100, 100)

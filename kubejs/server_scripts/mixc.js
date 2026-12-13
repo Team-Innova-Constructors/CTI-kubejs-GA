@@ -315,6 +315,16 @@ ServerEvents.recipes(event => {
             'minecraft:snowball'
         ]
     )
+    event.shapeless(Item.of('minecraft:redstone', 4), [
+            'kubejs:crystal_redstone',
+            'minecraft:snowball'
+        ]
+    )
+    event.shapeless(Item.of('minecraft:glowstone_dust', 4), [
+            'kubejs:crystal_glowstone',
+            'minecraft:snowball'
+        ]
+    )
     event.shapeless(Item.of('cti:test_tool', 1), [
             'ae2:certus_quartz_wrench',
         ]

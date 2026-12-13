@@ -369,21 +369,21 @@ ServerEvents.recipes(event => {
     addOreMelting('kubejs:crystal_redstone', {
         fluid: "thermal:redstone",
         amount: 900
-    }, {fluid: "tconstruct:molten_quartz", amount: 100, rate: "gem"}, 1800, 80, "gem")
+    }, {fluid: "tconstruct:molten_quartz", amount: 100, rate: "gem"}, 500, 80, "gem")
     addOreMelting('kubejs:crystal_ender', {fluid: "thermal:ender", amount: 1000}, {
         fluid: "tconstruct:molten_quartz",
         amount: 100,
         rate: "gem"
-    }, 1800, 80, "gem")
+    }, 500, 80, "gem")
     addOreMelting('kubejs:crystal_glowstone', {
         fluid: "thermal:glowstone",
         amount: 400
-    }, {fluid: "tconstruct:molten_quartz", amount: 100, rate: "gem"}, 1800, 80, "gem")
+    }, {fluid: "tconstruct:molten_quartz", amount: 100, rate: "gem"}, 500, 80, "gem")
     //coe的矿物
     addOreMelting('createoreexcavation:raw_redstone', {
         fluid: "thermal:redstone",
         amount: 900
-    }, {fluid: "thermal:glowstone", amount: 300, rate: "gem"}, 1800, 80, "metal")
+    }, {fluid: "thermal:glowstone", amount: 300, rate: "gem"}, 1200, 80, "metal")
     addOreMelting('createoreexcavation:raw_diamond', {
         fluid: "tconstruct:molten_diamond",
         amount: 300
