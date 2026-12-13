@@ -172,7 +172,7 @@ ServerEvents.recipes(event=>{
             Fluid.of("tconstruct:molten_zinc",5),
             Fluid.of("tconstruct:molten_lead",5)
         ],
-        7,90700
+        8,90700
     )
     event.recipes.cti.electrolyser_anode(
         Fluid.of(Fluid.LAVA_ID,400),
