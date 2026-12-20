@@ -72,7 +72,7 @@
       "slash_color": 0
     },
     "etshtinker:ionizer": {
-      "cooldown": 100,
+      "cooldown": 45,
       "plasmarange": 50,
       "damagemultiplier": 1.5
     },

@@ -6,7 +6,7 @@
     },
     "tinkers_ingenuity:laser_medium": {
       "laser_range": 1,
-      "cooldown": 0
+      "cooldown": 1
     }
   }
 }

@@ -67,9 +67,9 @@
       "fluid_capacity": 18000
     },
     "etshtinker:ionizer": {
-      "cooldown": 70,
+      "cooldown": 36,
       "plasmarange": 30,
-      "damagemultiplier": 2.5
+      "damagemultiplier": 9.5
     },
     "tinkers_ingenuity:battery": {
       "energy_capacity": 28000,

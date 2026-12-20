@@ -6,7 +6,12 @@
     },
     "tinkers_ingenuity:laser_medium": {
       "laser_range": 64,
-      "cooldown": 0
+      "cooldown": 1
+    },
+    "etshtinker:ionizer": {
+      "cooldown": 4,
+      "plasmarange": 64,
+      "damagemultiplier": 99
     },
     "tinkers_ingenuity:curio_extra": {},
     "tinkers_ingenuity:curio_main": {

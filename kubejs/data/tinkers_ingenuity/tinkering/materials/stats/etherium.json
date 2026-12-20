@@ -43,6 +43,11 @@
       "laser_range": 28,
       "cooldown": 0.4
     },
+    "etshtinker:ionizer": {
+      "cooldown": 12,
+      "plasmarange": 8,
+      "damagemultiplier": 3
+    },
     "tinkers_ingenuity:curio_extra": {},
     "tinkers_ingenuity:curio_main": {
       "armor": 1,

@@ -47,6 +47,11 @@
     "tinkers_ingenuity:laser_medium": {
       "laser_range": 24,
       "cooldown": 0.9
+    },
+    "etshtinker:ionizer": {
+      "cooldown": 32,
+      "plasmarange": 18,
+      "damagemultiplier": 3.6
     }
   }
 }

@@ -1071,6 +1071,377 @@ ServerEvents.recipes(event => {
         '   ',
         'A A'
     ],{A: "kubejs:zirconium_alloy"})
+
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDDA",
+    "BEFGB",
+    "ACDDA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "tinkers_thinking:tinkers_bronze_ingot"
+    },
+    "C": {
+      "item": "create:sturdy_sheet"
+    },
+    "D": {
+      "item": "ae2:charged_certus_quartz_crystal"
+    },
+    "E": {
+      "item": "tinkers_thinking:chlorophyte_block"
+    },
+    "F": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "G": {
+      "item": "ae2:charged_staff"
+    }
+  },
+  "result": {
+    "item": "etshtinker:laser_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACCCA",
+    "BDEDB",
+    "ACCCA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:silver_ingot"
+    },
+    "C": {
+      "item": "tconstruct:copper_can"
+    },
+    "D": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "result": {
+    "item": "etshtinker:ammo_boost_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDCA",
+    "BEFEB",
+    "ACDCA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:silver_ingot"
+    },
+    "C": {
+      "item": "kubejs:dust_pyrotheum"
+    },
+    "D": {
+      "item": "etshtinker:knsu"
+    },
+    "E": {
+      "item": "create:sturdy_sheet"
+    },
+    "F": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "result": {
+    "item": "etshtinker:damage_boost_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDCA",
+    "BEFEB",
+    "ACDCA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:silver_ingot"
+    },
+    "C": {
+      "item": "kubejs:dust_cryotheum"
+    },
+    "D": {
+      "item": "minecraft:blue_ice"
+    },
+    "E": {
+      "item": "create:sturdy_sheet"
+    },
+    "F": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "result": {
+    "item": "etshtinker:cooldown_boost_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDEA",
+    "BFGFB",
+    "ACDHA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:silver_ingot"
+    },
+    "C": {
+      "item": "etshtinker:sculk_energycore"
+    },
+    "D": {
+      "item": "immersiveengineering:wirecoil_redstone"
+    },
+    "E": {
+      "item": "ae2:level_emitter"
+    },
+    "F": {
+      "item": "create:sturdy_sheet"
+    },
+    "G": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "H": {
+      "item": "modularrouters:detector_module",
+    }
+  },
+  "result": {
+    "item": "etshtinker:sonic_boom_autofire_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDEA",
+    "BFGHB",
+    "ACDEA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "tinkers_thinking:tinkers_bronze_ingot"
+    },
+    "C": {
+      "item": "cti:silicated_drain"
+    },
+    "D": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "cti:silicated_ingot_gauge"
+    },
+    "F": {
+      "item": "mekanism:flamethrower"
+    },
+    "G": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "H": {
+      "item": "tinkers_reforged:blazium_block"
+    }
+  },
+  "result": {
+    "item": "etshtinker:scatter_blaster_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACCDA",
+    "BEFFB",
+    "ACCDA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "tconstruct:amethyst_bronze_ingot"
+    },
+    "C": {
+      "item": "etshtinker:hardlead_plate"
+    },
+    "D": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "tinkers_thinking:echo_bronze_ingot"
+    },
+    "F": {
+      "item": "kubejs:evil_mechanism"
+    }
+  },
+  "result": {
+    "item": "etshtinker:forward_level_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDEA",
+    "BFFEB",
+    "ACDEA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "tconstruct:amethyst_bronze_ingot"
+    },
+    "C": {
+      "item": "kubejs:compressed_hardlead"
+    },
+    "D": {
+      "item": "tinkers_thinking:echo_bronze_ingot"
+    },
+    "E": {
+      "item": "kubejs:evil_mechanism"
+    },
+    "F": {
+      "item": "twilightforest:carminite"
+    }
+  },
+  "result": {
+    "item": "etshtinker:shield_level_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "A   A",
+    "B C B",
+    "A   A",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:invar_ingot"
+    },
+    "C": {
+      "item": "etshtinker:ionized_cannon_prototype"
+    }
+  },
+  "result": {
+    "item": "etshtinker:sonic_universal_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDCA",
+    "BDEFB",
+    "ACFCA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:invar_ingot"
+    },
+    "C": {
+      "item": "l2complements:sculkium_block"
+    },
+    "D": {
+      "item": "etshtinker:sculk_energycore"
+    },
+    "E": {
+      "item": "minecraft:sculk_catalyst"
+    },
+    "F": {
+      "item": "tinkers_thinking:echo_bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "etshtinker:sonic_universal_module"
+  }
+})
+event.custom({
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "AABAA",
+    "ACDEA",
+    "BFGFB",
+    "AEDCA",
+    "AABAA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:silicon_carbide"
+    },
+    "B": {
+      "item": "thermal:invar_ingot"
+    },
+    "C": {
+      "item": "etshtinker:sculk_energycore"
+    },
+    "D": {
+      "item": "thermal_parallel:argument_parallel"
+    },
+    "E": {
+      "item": "pneumaticcraft:heat_sink"
+    },
+    "F": {
+      "item": "pneumaticcraft:vortex_tube"
+    },
+    "G": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "result": {
+    "item": "etshtinker:parallel_cooling_universal_module"
+  }
+})
+
 })
 let $ToolActions = Java.loadClass("net.minecraftforge.common.ToolActions")
 BlockEvents.rightClicked(event=>{

@@ -48,6 +48,11 @@
       "laser_range": 30,
       "cooldown": 0.125
     },
+    "etshtinker:ionizer": {
+      "cooldown": 40,
+      "plasmarange": 32,
+      "damagemultiplier": 9
+    },
     "solidarytinker:soulge_heart": {
       "detection_range": 40,
       "exert_times": 60,

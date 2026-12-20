@@ -43,9 +43,9 @@
         "toughness": 15
       },
       "etshtinker:ionizer": {
-        "cooldown": 60,
+        "cooldown": 45,
         "plasmarange": 24,
-        "damagemultiplier": 6
+        "damagemultiplier": 8
       },
       "etshtinker:plasma_generator": {
         "damagemultiplier": 1.75,

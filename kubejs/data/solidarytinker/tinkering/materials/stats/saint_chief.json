@@ -36,7 +36,7 @@
       "fluid_capacity": 72000
     },
     "etshtinker:ionizer": {
-      "cooldown": 40,
+      "cooldown": 20,
       "plasmarange": 35,
       "damagemultiplier": 6.5
     },

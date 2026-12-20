@@ -55,6 +55,11 @@
       "toughness": 0.2,
       "attack": 0.2,
       "arrow_damage": 0.15
+    },
+    "etshtinker:ionizer": {
+      "cooldown": 15,
+      "plasmarange": 11,
+      "damagemultiplier": 3.83
     }
   }
 }
