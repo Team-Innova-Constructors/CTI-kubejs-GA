@@ -55,7 +55,7 @@
       "durability": 0.2
     },
     "tinkers_ingenuity:laser_medium": {
-      "laser_range": 35,
+      "laser_range": 10,
       "cooldown": 0.2
     },
     "tinkers_ingenuity:curio_extra": {},

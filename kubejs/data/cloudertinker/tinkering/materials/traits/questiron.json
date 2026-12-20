@@ -1,5 +1,16 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:forestquest",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:crumblehorn",
+        "level": 1
+      }
+  ],
   "perStat": {
+    
     "tconstruct:head": [
       {
         "name": "cloudertinker:forestquest",

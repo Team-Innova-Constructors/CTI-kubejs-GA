@@ -1,4 +1,18 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:lichcurse",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:twilightprotece",
+        "level": 1
+      },
+      {
+        "name": "tconstruct:smite",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

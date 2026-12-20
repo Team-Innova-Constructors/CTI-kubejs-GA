@@ -1,4 +1,19 @@
-{"perStat": {
+{
+  "default": [
+    {
+      "name": "tconstruct:overslime",
+      "level": 1
+    },
+    {
+      "name": "cloudertinker:twilight",
+      "level": 1
+    },
+    {
+      "name": "cti:replace_overlost",
+      "level": 1
+    }
+  ],
+  "perStat": {
   "tconstruct:head": [
     {
       "name": "tconstruct:overslime",

@@ -13,6 +13,11 @@
     "etshtinker:fluid_chamber": {
       "fluid_capacity": 10000
     },
+    "etshtinker:ionizer": {
+      "cooldown": 11,
+      "plasmarange": 32,
+      "damagemultiplier": 2.5
+    },
     "tconstruct:binding": {},
     "tconstruct:handle": {
       "durability": 0.35,
@@ -67,5 +72,13 @@
     "durability": 675,
     "knockback_resistance": 0.1,
     "toughness": 4
-  }
+  },
+  "tinkers_ingenuity:battery": {
+      "energy_capacity": 19000,
+      "durability": 0.2
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 16,
+      "cooldown": 0.3
+    }
 }

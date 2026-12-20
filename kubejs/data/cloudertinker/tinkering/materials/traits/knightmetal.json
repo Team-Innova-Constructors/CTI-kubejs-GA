@@ -1,4 +1,14 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:twilight",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:stalwart",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

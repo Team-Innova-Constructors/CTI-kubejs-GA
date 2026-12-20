@@ -25,6 +25,14 @@
       "melee_damage": 3.55
     },
     "tconstruct:maille": {},
-    "tconstruct:shield_core": {}
+    "tconstruct:shield_core": {},
+    "tinkers_ingenuity:battery": {
+      "energy_capacity": 190000,
+      "durability": 0.5
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 8,
+      "cooldown": 0.3
+    }
   }
 }

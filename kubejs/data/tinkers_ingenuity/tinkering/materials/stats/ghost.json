@@ -14,6 +14,14 @@
       "melee_attack": 7
     },
     "tconstruct:limb": null,
-    "tconstruct:grip": null
+    "tconstruct:grip": null,
+    "tinkers_ingenuity:battery": {
+      "energy_capacity": 2000,
+      "durability": 0.3
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 20,
+      "cooldown": 0.65
+    }
   }
 }

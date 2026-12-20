@@ -1,4 +1,18 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:twilight",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:synergy",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:harmonize",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

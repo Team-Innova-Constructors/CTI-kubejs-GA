@@ -1,4 +1,11 @@
-{"perStat": {
+{
+  "default": [
+    {
+      "name": "cloudertinker:fragile",
+      "level": 1
+    }
+  ],
+  "perStat": {
   "tconstruct:head": [
     {
       "name": "cloudertinker:fragile",

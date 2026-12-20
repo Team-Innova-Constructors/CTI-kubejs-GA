@@ -1,4 +1,14 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:frostcraft",
+        "level": 2
+      },
+      {
+        "name": "cloudertinker:frostsword",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

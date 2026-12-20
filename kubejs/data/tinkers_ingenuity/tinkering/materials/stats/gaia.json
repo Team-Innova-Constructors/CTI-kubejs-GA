@@ -17,13 +17,7 @@
     "tconstruct:grip": null,
     "tconstruct:maille": {},
     "tconstruct:shield_core": {},
-    "tinkers_ingenuity:battery": {
-      "energy_capacity": 30000,
-      "durability": 0.6
-    },
-    "tinkers_ingenuity:laser_medium": {
-      "laser_range": 35,
-      "cooldown": 0.3
-    }
+    "tinkers_ingenuity:battery": null,
+    "tinkers_ingenuity:laser_medium": null
   }
 }

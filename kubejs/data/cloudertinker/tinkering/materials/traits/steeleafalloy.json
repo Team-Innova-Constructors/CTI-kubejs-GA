@@ -1,4 +1,22 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:twilight",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:synergy",
+        "level": 1
+      },
+      {
+        "name": "tconstruct:pierce",
+        "level": 2
+      },
+      {
+        "name": "cti:cutter",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

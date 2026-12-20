@@ -1,4 +1,14 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:resentment",
+        "level": 1
+      },
+      {
+        "name": "cloudertinker:relieveresentment",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

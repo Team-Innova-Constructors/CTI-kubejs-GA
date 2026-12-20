@@ -1,4 +1,23 @@
-{"perStat": {
+{
+  "default": [
+    {
+      "name": "cloudertinker:twilight",
+      "level": 1
+    },
+    {
+      "name": "cloudertinker:minotaurcharge",
+      "level": 1
+    },
+    {
+      "name": "tconstruct:golden",
+      "level": 1
+    },
+    {
+      "name": "cti:cutter",
+      "level": 3
+    }
+  ],
+  "perStat": {
   "tconstruct:head": [
     {
       "name": "cloudertinker:twilight",

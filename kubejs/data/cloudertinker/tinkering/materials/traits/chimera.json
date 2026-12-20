@@ -1,4 +1,14 @@
 {
+  "default": [
+    {
+        "name": "cloudertinker:variablood",
+        "level": 1
+      },
+      {
+        "name": "cti:turn_bad_to_blessing",
+        "level": 1
+      }
+  ],
   "perStat": {
     "tconstruct:head": [
       {

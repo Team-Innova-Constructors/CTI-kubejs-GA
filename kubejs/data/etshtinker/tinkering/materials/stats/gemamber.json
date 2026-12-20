@@ -41,6 +41,14 @@
       "max_level": 28,
       "perception_count": 8,
       "perception_cooldown": 8
+    },
+    "tinkers_ingenuity:battery": {
+      "energy_capacity": 529000,
+      "durability": 1.2
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 32,
+      "cooldown": 0.6
     }
   }
 }

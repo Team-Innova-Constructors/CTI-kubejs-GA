@@ -68,6 +68,14 @@
       "exert_times": 20,
       "attack_frequency": 8,
       "kill_threshold": 0.15
+    },
+    "tinkers_ingenuity:battery": {
+      "energy_capacity": 256000,
+      "durability": 1.2
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 16,
+      "cooldown": 0.35
     }
   }
 }

@@ -56,6 +56,14 @@
       "toughness": 0.4,
       "attack": 0.75,
       "arrow_damage": 0.25
+    },
+    "tinkers_ingenuity:battery": {
+      "energy_capacity": 29000,
+      "durability": 0.35
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 27,
+      "cooldown": 0.5
     }
   }
 }

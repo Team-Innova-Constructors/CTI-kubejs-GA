@@ -13,6 +13,11 @@
       "fluidefficiency": 1.25,
       "slash_color": 1
     },
+    "etshtinker:ionizer": {
+      "cooldown": 24,
+      "plasmarange": 32,
+      "damagemultiplier": 3.2
+    },
     "tconstruct:binding": {},
     "tconstruct:handle": {
       "durability": 1.5,
@@ -66,6 +71,13 @@
       "durability": 425,
       "knockback_resistance": 0.07,
       "toughness": 2
+    },"tinkers_ingenuity:battery": {
+      "energy_capacity": 190000,
+      "durability": 2.2
+    },
+    "tinkers_ingenuity:laser_medium": {
+      "laser_range": 40,
+      "cooldown": 0.65
     }
   }
 }

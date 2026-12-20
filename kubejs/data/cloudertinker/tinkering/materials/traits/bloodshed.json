@@ -1,4 +1,19 @@
-{"perStat": {
+{
+  "default": [
+    {
+      "name": "cloudertinker:lichcurse",
+      "level": 1
+    },
+    {
+      "name": "cloudertinker:sacrificeblood",
+      "level": 1
+    },
+    {
+      "name": "tconstruct:necrotic",
+      "level": 1
+    }
+  ],
+  "perStat": {
   "tconstruct:head": [
     {
       "name": "cloudertinker:lichcurse",

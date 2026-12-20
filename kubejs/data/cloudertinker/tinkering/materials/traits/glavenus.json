@@ -1,4 +1,18 @@
 {
+  "default": [
+    {
+        "name": "cti:replaced_conducting",
+        "level": 2
+      },
+      {
+        "name": "cti:high_heat",
+        "level": 2
+      },
+    {
+      "name": "cloudertinker:highspirits",
+      "level": 2
+    }
+  ],
   "perStat": {
     "tconstruct:head": [
       {
