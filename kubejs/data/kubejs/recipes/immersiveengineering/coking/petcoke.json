@@ -8,8 +8,8 @@
     "count": 2
   },
   "inputfluid": {
-    "amount": 125,
-    "tag": "minecraft:water"
+    "amount": 100,
+    "tag": "forge:hydrogen"
   },
   "result": {
     "count": 2,
