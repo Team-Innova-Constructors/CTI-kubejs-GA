@@ -131,6 +131,13 @@ StartupEvents.registry("fluid",event=>{
         newFluidAttributes.tickDelay(20);
         newFluid.attributes = newFluidAttributes;
     }
+    function createFluidWithNameNoTexture([name,temp,dsname]) {
+        let newFluid = event.create(name).temperature(temp).displayName(dsname)
+        let newFluidAttributes = newFluid.createAttributes();
+        newFluidAttributes.dropOff(2);
+        newFluidAttributes.tickDelay(20);
+        newFluid.attributes = newFluidAttributes;
+    }
     function createThinFluid([name,color,temp]) {
         let newFluid = event.create(name).thinTexture(color).bucketColor(color).temperature(temp).displayName(name)
         let newFluidAttributes = newFluid.createAttributes();
@@ -185,6 +192,7 @@ StartupEvents.registry("fluid",event=>{
     createFluidWithName(["molten_meteorium_shard",0xFFA1C8,1273,"熔融陨铁碎金属"])
     createFluidWithName(["molten_meteorium_ore",0xEBA49B,1273,"熔融陨铁矿"])
     createFluidWithName(["molten_enriched_slag",0xa80901,1273,"熔融富集矿物混合物"])
+    createFluidWithNameNoTexture(["lava_exo",20273,"解构熔岩"])
 
     for(let entry of salts){
         createFluidWithName(["molten_"+entry.id,entry.color,1273,"熔融"+entry.name])

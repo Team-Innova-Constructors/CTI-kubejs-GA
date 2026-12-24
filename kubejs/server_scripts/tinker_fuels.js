@@ -44,6 +44,15 @@ ServerEvents.recipes(event => {
         "duration": 200,
         "temperature": 9500
     })
+    event.custom({
+        "type": "tconstruct:melting_fuel",
+        "fluid": {
+            "name": "kubejs:lava_exo",
+            "amount": 1
+        },
+        "duration": 200,
+        "temperature": 20000
+    })
 
     event.custom({
         "type": "tconstruct:alloy",
@@ -102,6 +111,24 @@ ServerEvents.recipes(event => {
         "temperature": 4500
     })
 
+    event.custom({
+        "type": "tconstruct:alloy",
+        "result": {
+            "fluid": "kubejs:lava_exo",
+            "amount": 500
+        },
+        "inputs": [
+            {
+                "fluid": "cti:lava_atomic",
+                "amount": 8000
+            },
+            {
+                "fluid": "etshtinker:molten_exo_alloy",
+                "amount": 90
+            }
+        ],
+        "temperature": 16000
+    })
     event.custom({
         "type": "tconstruct:alloy",
         "result": {
